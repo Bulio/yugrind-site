@@ -1,6 +1,6 @@
-// Generato da scripts/build_data.py il 2026-11-29 09:22. Non modificare a mano.
+// Generato da scripts/build_data.py il 2026-11-29 18:24. Non modificare a mano.
 window.PLE_DATA = {
- "generated": "2026-11-29 09:22",
+ "generated": "2026-11-29 18:24",
  "festivals": [
   {
    "tour": "Malta Poker Festival",
