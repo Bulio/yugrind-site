@@ -1,6 +1,6 @@
-// Generato da scripts/build_data.py il 2026-11-28 06:33. Non modificare a mano.
+// Generato da scripts/build_data.py il 2026-11-29 09:22. Non modificare a mano.
 window.PLE_DATA = {
- "generated": "2026-11-28 06:33",
+ "generated": "2026-11-29 09:22",
  "festivals": [
   {
    "tour": "Malta Poker Festival",
@@ -3654,114 +3654,6 @@ window.PLE_DATA = {
   }
  ],
  "dated": [
-  {
-   "venue_id": "casino-baden-baden-bei-wien",
-   "date": "2026-11-28",
-   "time": "15:00",
-   "name": "CAPT Million DAY 2",
-   "series": "CAPT",
-   "buy_in_eur": 550,
-   "buy_in_text": "€ 500 + 50",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-11-28-capt-million-day-2-baden"
-  },
-  {
-   "venue_id": "casino-baden-baden-bei-wien",
-   "date": "2026-11-28",
-   "time": "16:00",
-   "name": "Mystery Bounty Turnier",
-   "series": "CAPT",
-   "buy_in_eur": 880,
-   "buy_in_text": "€ 800 + 80",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-11-28-mystery-bounty-turnier-baden"
-  },
-  {
-   "venue_id": "casino-linz-linz",
-   "date": "2026-11-28",
-   "time": "17:00",
-   "name": "Saturday Deepstack Freezeout",
-   "series": null,
-   "buy_in_eur": 120,
-   "buy_in_text": "€ 100 + 20",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-11-28-saturday-deepstack-freezeout-linz"
-  },
-  {
-   "venue_id": "casino-seefeld-seefeld-in-tirol",
-   "date": "2026-11-28",
-   "time": "17:20",
-   "name": "Saturday Poker Challenge NLH Deepstack XL",
-   "series": null,
-   "buy_in_eur": 120,
-   "buy_in_text": "€ 100 + 20",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-11-28-saturday-poker-challenge-nlh-classic-seefeld"
-  },
-  {
-   "venue_id": "casino-salzburg-salzburg",
-   "date": "2026-11-28",
-   "time": "17:30",
-   "name": "NLH | PLO Early Bird Bonus",
-   "series": null,
-   "buy_in_eur": 100,
-   "buy_in_text": "€ 100",
-   "guarantee_eur": null,
-   "kind": "cash",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-11-28-nlh-plo-early-bird-bonus-salzburg"
-  },
-  {
-   "venue_id": "casino-salzburg-salzburg",
-   "date": "2026-11-28",
-   "time": "17:30",
-   "name": "NLH | PLO Bad Beat Jackpot",
-   "series": null,
-   "buy_in_eur": 100,
-   "buy_in_text": "€ 100",
-   "guarantee_eur": null,
-   "kind": "cash",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-11-28-nlh-plo-bad-beat-jackpot-salzburg"
-  },
-  {
-   "venue_id": "banco-casino-bratislava-bratislava",
-   "date": "2026-11-28",
-   "time": "19:00",
-   "name": "Saturday Ladies Night",
-   "series": null,
-   "buy_in_eur": 30,
-   "buy_in_text": null,
-   "guarantee_eur": 3000,
-   "kind": "tournament",
-   "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=afba5790-7604-4bc6-b28f-5de98efb1f7a"
-  },
-  {
-   "venue_id": "casino-linz-linz",
-   "date": "2026-11-28",
-   "time": "19:00",
-   "name": "Weekly High Hand",
-   "series": null,
-   "buy_in_eur": 100,
-   "buy_in_text": "€ 100",
-   "guarantee_eur": null,
-   "kind": "cash",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-11-28-weekly-high-hand-linz"
-  },
-  {
-   "venue_id": "casino-linz-linz",
-   "date": "2026-11-28",
-   "time": "19:00",
-   "name": "Weekly High Hand",
-   "series": null,
-   "buy_in_eur": 100,
-   "buy_in_text": "€ 100",
-   "guarantee_eur": null,
-   "kind": "cash",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-11-28-weekly-high-hand-linz-1"
-  },
   {
    "venue_id": "casino-baden-baden-bei-wien",
    "date": "2026-11-29",
