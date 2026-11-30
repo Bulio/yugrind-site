@@ -1,6 +1,6 @@
-// Generato da scripts/build_data.py il 2026-11-30 07:04. Non modificare a mano.
+// Generato da scripts/build_data.py il 2026-11-30 17:33. Non modificare a mano.
 window.PLE_DATA = {
- "generated": "2026-11-30 07:04",
+ "generated": "2026-11-30 17:33",
  "festivals": [
   {
    "tour": "Malta Poker Festival",
@@ -5884,13 +5884,13 @@ window.PLE_DATA = {
    "venue_id": "casino-graz-graz",
    "date": "2026-12-15",
    "time": "19:00",
-   "name": "Dienstagsturnier: Newcomer Mystery Bounty",
+   "name": "Dienstagsturnier: Beginner Mystery Bounty",
    "series": null,
    "buy_in_eur": 60,
    "buy_in_text": "€ 50 + 10",
    "guarantee_eur": null,
    "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-15-dienstagsturnier-newcomer-mystery-bounty-graz"
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-15-dienstagsturnier-beginner-mystery-bounty-graz"
   },
   {
    "venue_id": "casino-salzburg-salzburg",
@@ -8094,8 +8094,8 @@ window.PLE_DATA = {
    "time": "13:30",
    "name": "Limit Seven Card Stud Championship FINAL DAY",
    "series": "CAPT",
-   "buy_in_eur": null,
-   "buy_in_text": null,
+   "buy_in_eur": 330,
+   "buy_in_text": "€ 300 + 30",
    "guarantee_eur": null,
    "kind": "tournament",
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-15-limit-seven-card-stud-championship-final-day-seefeld"
@@ -9217,7 +9217,7 @@ window.PLE_DATA = {
    "key": "casinos_at",
    "label": "Casinos Austria",
    "url": "https://www.casinos.at/events/poker-kalender",
-   "fetched_at": "2026-11-30T07:04",
+   "fetched_at": "2026-11-30T17:32",
    "rows": 360
   }
  ]
