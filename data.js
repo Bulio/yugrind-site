@@ -1,6 +1,6 @@
-// Generato da scripts/build_data.py il 2026-11-30 17:33. Non modificare a mano.
+// Generato da scripts/build_data.py il 2026-12-01 06:33. Non modificare a mano.
 window.PLE_DATA = {
- "generated": "2026-11-30 17:33",
+ "generated": "2026-12-01 06:33",
  "festivals": [
   {
    "tour": "Malta Poker Festival",
@@ -3768,102 +3768,6 @@ window.PLE_DATA = {
   }
  ],
  "dated": [
-  {
-   "venue_id": "casino-baden-baden-bei-wien",
-   "date": "2026-11-30",
-   "time": "16:00",
-   "name": "CAPT Million FINAL DAY",
-   "series": "CAPT",
-   "buy_in_eur": 550,
-   "buy_in_text": "€ 500 + 50",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-11-30-capt-million-final-day-baden"
-  },
-  {
-   "venue_id": "casino-baden-baden-bei-wien",
-   "date": "2026-11-30",
-   "time": "17:00",
-   "name": "Micro CAPT Million",
-   "series": "CAPT",
-   "buy_in_eur": 60,
-   "buy_in_text": "€ 50 + 10",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-11-30-micro-capt-million-baden"
-  },
-  {
-   "venue_id": "casino-salzburg-salzburg",
-   "date": "2026-11-30",
-   "time": "17:30",
-   "name": "NLH | PLO Early Bird Bonus",
-   "series": null,
-   "buy_in_eur": 100,
-   "buy_in_text": "€ 100",
-   "guarantee_eur": null,
-   "kind": "cash",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-11-30-nlh-plo-early-bird-bonus-salzburg"
-  },
-  {
-   "venue_id": "casino-salzburg-salzburg",
-   "date": "2026-11-30",
-   "time": "17:30",
-   "name": "NLH | PLO Bad Beat Jackpot",
-   "series": null,
-   "buy_in_eur": 100,
-   "buy_in_text": "€ 100",
-   "guarantee_eur": null,
-   "kind": "cash",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-11-30-nlh-plo-bad-beat-jackpot-salzburg"
-  },
-  {
-   "venue_id": "casino-innsbruck-innsbruck",
-   "date": "2026-11-30",
-   "time": "18:20",
-   "name": "NLH Deepstack Wochenturnier",
-   "series": null,
-   "buy_in_eur": 60,
-   "buy_in_text": "€ 50 + 10",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-11-30-nlh-deepstack-wochenturnier-innsbruck"
-  },
-  {
-   "venue_id": "banco-casino-bratislava-bratislava",
-   "date": "2026-11-30",
-   "time": "19:00",
-   "name": "BCM Supersatellite to ME (15x Ticket GTD)",
-   "series": null,
-   "buy_in_eur": 35,
-   "buy_in_text": "30€ + 5€",
-   "guarantee_eur": 2550,
-   "kind": "tournament",
-   "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=5dfd3061-e5fa-47f8-9faf-274fc963c2b1"
-  },
-  {
-   "venue_id": "casino-linz-linz",
-   "date": "2026-11-30",
-   "time": "19:00",
-   "name": "Low Budget Monday",
-   "series": null,
-   "buy_in_eur": 30,
-   "buy_in_text": "€ 25 + 5",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-11-30-low-budget-monday-linz"
-  },
-  {
-   "venue_id": "casino-innsbruck-innsbruck",
-   "date": "2026-11-30",
-   "time": "19:00",
-   "name": "Cash Game Aktion",
-   "series": null,
-   "buy_in_eur": null,
-   "buy_in_text": null,
-   "guarantee_eur": null,
-   "kind": "cash",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-11-30-cash-game-aktion-innsbruck"
-  },
   {
    "venue_id": "casino-salzburg-salzburg",
    "date": "2026-12-01",
@@ -9109,6 +9013,30 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-01-nlh-satellite-wochenturnier-innsbruck"
   },
   {
+   "venue_id": "casino-baden-baden-bei-wien",
+   "date": "2027-02-02",
+   "time": "18:00",
+   "name": "Beginner mit Double Re-entry",
+   "series": null,
+   "buy_in_eur": 60,
+   "buy_in_text": "€ 50 + 10",
+   "guarantee_eur": null,
+   "kind": "tournament",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-02-beginner-mit-double-re-entry-baden"
+  },
+  {
+   "venue_id": "casino-innsbruck-innsbruck",
+   "date": "2027-02-02",
+   "time": "18:20",
+   "name": "NLH Beginner Wochenturnier",
+   "series": null,
+   "buy_in_eur": 36,
+   "buy_in_text": "€ 30 + 6",
+   "guarantee_eur": null,
+   "kind": "tournament",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-02-nlh-beginner-wochenturnier-innsbruck"
+  },
+  {
    "venue_id": "casino-salzburg-salzburg",
    "date": "2027-02-02",
    "time": "19:30",
@@ -9119,6 +9047,66 @@ window.PLE_DATA = {
    "guarantee_eur": null,
    "kind": "tournament",
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-02-poker-dienstag-salzburg"
+  },
+  {
+   "venue_id": "casino-innsbruck-innsbruck",
+   "date": "2027-02-03",
+   "time": "18:00",
+   "name": "NLH Deepstack XL",
+   "series": "Pokermania",
+   "buy_in_eur": 120,
+   "buy_in_text": "€ 100 + 20",
+   "guarantee_eur": null,
+   "kind": "tournament",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-03-nlh-deepstack-xl-innsbruck"
+  },
+  {
+   "venue_id": "casino-baden-baden-bei-wien",
+   "date": "2027-02-03",
+   "time": "18:00",
+   "name": "Surrender Turnier",
+   "series": null,
+   "buy_in_eur": 60,
+   "buy_in_text": "€ 50 + 10",
+   "guarantee_eur": null,
+   "kind": "tournament",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-03-surrender-turnier-baden"
+  },
+  {
+   "venue_id": "casino-salzburg-salzburg",
+   "date": "2027-02-03",
+   "time": "19:30",
+   "name": "Poker Mittwoch | NLH",
+   "series": null,
+   "buy_in_eur": 60,
+   "buy_in_text": "€ 50 + 10",
+   "guarantee_eur": null,
+   "kind": "tournament",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-03-poker-mittwoch-nlh-salzburg"
+  },
+  {
+   "venue_id": "casino-innsbruck-innsbruck",
+   "date": "2027-02-04",
+   "time": "17:00",
+   "name": "NLH Deepstack XXL",
+   "series": "Pokermania",
+   "buy_in_eur": 150,
+   "buy_in_text": "€ 130 + 20",
+   "guarantee_eur": null,
+   "kind": "tournament",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-04-nlh-deepstack-xxl-innsbruck"
+  },
+  {
+   "venue_id": "casino-salzburg-salzburg",
+   "date": "2027-02-04",
+   "time": "19:30",
+   "name": "Poker Donnerstag | Classic Freezeout",
+   "series": null,
+   "buy_in_eur": 150,
+   "buy_in_text": "€ 130 + 20",
+   "guarantee_eur": null,
+   "kind": "tournament",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-04-poker-donnerstag-classic-freezeout-salzburg"
   },
   {
    "venue_id": "banco-casino-bratislava-bratislava",
@@ -9217,7 +9205,7 @@ window.PLE_DATA = {
    "key": "casinos_at",
    "label": "Casinos Austria",
    "url": "https://www.casinos.at/events/poker-kalender",
-   "fetched_at": "2026-11-30T17:32",
+   "fetched_at": "2026-12-01T06:32",
    "rows": 360
   }
  ]
