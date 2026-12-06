@@ -1,6 +1,6 @@
-// Generato da scripts/build_data.py il 2026-12-06 06:36. Non modificare a mano.
+// Generato da scripts/build_data.py il 2026-12-06 17:33. Non modificare a mano.
 window.PLE_DATA = {
- "generated": "2026-12-06 06:36",
+ "generated": "2026-12-06 17:33",
  "festivals": [
   {
    "tour": "Malta Poker Festival",
@@ -3775,7 +3775,7 @@ window.PLE_DATA = {
    "series": null,
    "buy_in_eur": 170,
    "buy_in_text": null,
-   "guarantee_eur": 250000,
+   "guarantee_eur": 210000,
    "kind": "tournament",
    "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=162c46b3-6305-4f03-964e-7c77fdb06a3d"
   },
@@ -3787,7 +3787,7 @@ window.PLE_DATA = {
    "series": null,
    "buy_in_eur": 170,
    "buy_in_text": null,
-   "guarantee_eur": 250000,
+   "guarantee_eur": 210000,
    "kind": "tournament",
    "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=fe7622e2-a8a4-40ae-9cf4-d35e920ed539"
   },
@@ -3823,7 +3823,7 @@ window.PLE_DATA = {
    "series": null,
    "buy_in_eur": 170,
    "buy_in_text": null,
-   "guarantee_eur": 250000,
+   "guarantee_eur": 210000,
    "kind": "tournament",
    "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=24e9997c-c667-48dd-911f-2d34408512fc"
   },
@@ -8933,14 +8933,14 @@ window.PLE_DATA = {
    "key": "banco_ba",
    "label": "Banco Casino Bratislava",
    "url": "https://www.bancocasino.sk/ba/sk/turnaje",
-   "fetched_at": "2026-12-06T06:36",
+   "fetched_at": "2026-12-06T17:33",
    "rows": 70
   },
   {
    "key": "casinos_at",
    "label": "Casinos Austria",
    "url": "https://www.casinos.at/events/poker-kalender",
-   "fetched_at": "2026-12-06T06:36",
+   "fetched_at": "2026-12-06T17:32",
    "rows": 360
   }
  ]
