@@ -1,6 +1,6 @@
-// Generato da scripts/build_data.py il 2026-12-06 01:06. Non modificare a mano.
+// Generato da scripts/build_data.py il 2026-12-06 06:36. Non modificare a mano.
 window.PLE_DATA = {
- "generated": "2026-12-06 01:06",
+ "generated": "2026-12-06 06:36",
  "festivals": [
   {
    "tour": "Malta Poker Festival",
@@ -3792,18 +3792,6 @@ window.PLE_DATA = {
    "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=fe7622e2-a8a4-40ae-9cf4-d35e920ed539"
   },
   {
-   "venue_id": "banco-casino-bratislava-bratislava",
-   "date": "2026-12-06",
-   "time": "13:00",
-   "name": "MGC 10-Game Mix Final Day",
-   "series": null,
-   "buy_in_eur": 0,
-   "buy_in_text": null,
-   "guarantee_eur": 25000,
-   "kind": "tournament",
-   "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=1135e6f3-70a2-4b87-b567-2dec5cba7cc0"
-  },
-  {
    "venue_id": "casino-bregenz-bregenz",
    "date": "2026-12-06",
    "time": "14:00",
@@ -4176,6 +4164,18 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-08-dienstagsturnier-newcomer-tuesday-graz"
   },
   {
+   "venue_id": "casino-linz-linz",
+   "date": "2026-12-08",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-08-bad-beat-jackpot-linz"
+  },
+  {
    "venue_id": "casino-salzburg-salzburg",
    "date": "2026-12-08",
    "time": "19:30",
@@ -4258,6 +4258,18 @@ window.PLE_DATA = {
    "guarantee_eur": 3000,
    "kind": "tournament",
    "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=8ce0c746-bc8c-49a9-8c80-f13cae0f8d7b"
+  },
+  {
+   "venue_id": "casino-linz-linz",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-09-bad-beat-jackpot-linz"
   },
   {
    "venue_id": "casino-salzburg-salzburg",
@@ -4368,6 +4380,18 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-10-poker-thursday-nlh-classic-linz"
   },
   {
+   "venue_id": "casino-linz-linz",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-10-bad-beat-jackpot-linz"
+  },
+  {
    "venue_id": "casino-salzburg-salzburg",
    "date": "2026-12-10",
    "time": "19:30",
@@ -4466,6 +4490,18 @@ window.PLE_DATA = {
   {
    "venue_id": "casino-linz-linz",
    "date": "2026-12-11",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-11-bad-beat-jackpot-linz"
+  },
+  {
+   "venue_id": "casino-linz-linz",
+   "date": "2026-12-11",
    "time": "24:00",
    "name": "Poker Adventkalender Cash Game Aktion",
    "series": null,
@@ -4550,6 +4586,18 @@ window.PLE_DATA = {
   {
    "venue_id": "casino-linz-linz",
    "date": "2026-12-12",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-12-bad-beat-jackpot-linz"
+  },
+  {
+   "venue_id": "casino-linz-linz",
+   "date": "2026-12-12",
    "time": "24:00",
    "name": "Poker Adventkalender Cash Game Aktion",
    "series": null,
@@ -4618,6 +4666,18 @@ window.PLE_DATA = {
    "guarantee_eur": null,
    "kind": "cash",
    "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-13-omaha-tag-cash-game-baden"
+  },
+  {
+   "venue_id": "casino-linz-linz",
+   "date": "2026-12-13",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-13-bad-beat-jackpot-linz"
   },
   {
    "venue_id": "casino-linz-linz",
@@ -4702,6 +4762,18 @@ window.PLE_DATA = {
    "guarantee_eur": null,
    "kind": "cash",
    "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-14-cash-game-aktion-innsbruck"
+  },
+  {
+   "venue_id": "casino-linz-linz",
+   "date": "2026-12-14",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-14-bad-beat-jackpot-linz"
   },
   {
    "venue_id": "banco-casino-bratislava-bratislava",
@@ -4848,6 +4920,18 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-15-dienstagsturnier-beginner-mystery-bounty-graz"
   },
   {
+   "venue_id": "casino-linz-linz",
+   "date": "2026-12-15",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-15-bad-beat-jackpot-linz"
+  },
+  {
    "venue_id": "casino-salzburg-salzburg",
    "date": "2026-12-15",
    "time": "19:30",
@@ -4990,6 +5074,18 @@ window.PLE_DATA = {
    "guarantee_eur": null,
    "kind": "tournament",
    "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-16-dst-bounty-bregenz"
+  },
+  {
+   "venue_id": "casino-linz-linz",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-16-bad-beat-jackpot-linz"
   },
   {
    "venue_id": "casino-salzburg-salzburg",
@@ -5160,6 +5256,18 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-17-donnerstagsturnier-progressive-bounty-graz"
   },
   {
+   "venue_id": "casino-linz-linz",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-17-bad-beat-jackpot-linz"
+  },
+  {
    "venue_id": "casino-salzburg-salzburg",
    "date": "2026-12-17",
    "time": "19:30",
@@ -5316,6 +5424,18 @@ window.PLE_DATA = {
    "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=93b21c80-95f3-4904-8033-34c3e96a69fa"
   },
   {
+   "venue_id": "casino-linz-linz",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-18-bad-beat-jackpot-linz"
+  },
+  {
    "venue_id": "banco-casino-bratislava-bratislava",
    "date": "2026-12-18",
    "time": "22:00",
@@ -5460,6 +5580,18 @@ window.PLE_DATA = {
    "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=ef030a95-848c-4efa-80ff-537c670babd2"
   },
   {
+   "venue_id": "casino-linz-linz",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-19-bad-beat-jackpot-linz"
+  },
+  {
    "venue_id": "banco-casino-bratislava-bratislava",
    "date": "2026-12-19",
    "time": "22:00",
@@ -5570,6 +5702,18 @@ window.PLE_DATA = {
   {
    "venue_id": "casino-linz-linz",
    "date": "2026-12-20",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-20-bad-beat-jackpot-linz"
+  },
+  {
+   "venue_id": "casino-linz-linz",
+   "date": "2026-12-20",
    "time": "24:00",
    "name": "Poker Adventkalender Cash Game Aktion",
    "series": null,
@@ -5662,6 +5806,18 @@ window.PLE_DATA = {
    "guarantee_eur": null,
    "kind": "cash",
    "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-21-cash-game-aktion-innsbruck"
+  },
+  {
+   "venue_id": "casino-linz-linz",
+   "date": "2026-12-21",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-21-bad-beat-jackpot-linz"
   },
   {
    "venue_id": "casino-linz-linz",
@@ -5784,6 +5940,18 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-22-dienstagsturnier-newcomer-bounty-graz"
   },
   {
+   "venue_id": "casino-linz-linz",
+   "date": "2026-12-22",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-22-bad-beat-jackpot-linz"
+  },
+  {
    "venue_id": "casino-salzburg-salzburg",
    "date": "2026-12-22",
    "time": "19:30",
@@ -5858,6 +6026,18 @@ window.PLE_DATA = {
   {
    "venue_id": "casino-linz-linz",
    "date": "2026-12-23",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-23-bad-beat-jackpot-linz"
+  },
+  {
+   "venue_id": "casino-linz-linz",
+   "date": "2026-12-23",
    "time": "23:30",
    "name": "Poker Adventkalender Cash Game Aktion",
    "series": null,
@@ -5878,6 +6058,18 @@ window.PLE_DATA = {
    "guarantee_eur": null,
    "kind": "tournament",
    "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=f4ecd26f-0850-47ab-ac16-a895aff60cc4"
+  },
+  {
+   "venue_id": "casino-linz-linz",
+   "date": "2026-12-24",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-24-bad-beat-jackpot-linz"
   },
   {
    "venue_id": "banco-casino-bratislava-bratislava",
@@ -5938,6 +6130,18 @@ window.PLE_DATA = {
    "guarantee_eur": null,
    "kind": "cash",
    "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-25-x-mas-cash-game-aktion-innsbruck"
+  },
+  {
+   "venue_id": "casino-linz-linz",
+   "date": "2026-12-25",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-25-bad-beat-jackpot-linz"
   },
   {
    "venue_id": "casino-linz-linz",
@@ -6048,6 +6252,18 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-26-x-mas-cash-game-days-graz"
   },
   {
+   "venue_id": "casino-linz-linz",
+   "date": "2026-12-26",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-26-bad-beat-jackpot-linz"
+  },
+  {
    "venue_id": "casino-velden-velden-am-worthersee",
    "date": "2026-12-26",
    "time": "21:00",
@@ -6154,6 +6370,18 @@ window.PLE_DATA = {
    "guarantee_eur": null,
    "kind": "cash",
    "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-27-x-mas-cash-game-days-graz"
+  },
+  {
+   "venue_id": "casino-linz-linz",
+   "date": "2026-12-27",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-27-bad-beat-jackpot-linz"
   },
   {
    "venue_id": "casino-velden-velden-am-worthersee",
@@ -6274,6 +6502,18 @@ window.PLE_DATA = {
    "guarantee_eur": null,
    "kind": "cash",
    "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-28-x-mas-cash-game-days-graz"
+  },
+  {
+   "venue_id": "casino-linz-linz",
+   "date": "2026-12-28",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-28-bad-beat-jackpot-linz"
   },
   {
    "venue_id": "casino-velden-velden-am-worthersee",
@@ -6408,6 +6648,18 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-29-dienstagsturnier-beginner-tuesday-classic-graz"
   },
   {
+   "venue_id": "casino-linz-linz",
+   "date": "2026-12-29",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-29-bad-beat-jackpot-linz"
+  },
+  {
    "venue_id": "casino-velden-velden-am-worthersee",
    "date": "2026-12-29",
    "time": "21:00",
@@ -6492,6 +6744,18 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-30-x-mas-cash-game-aktion-innsbruck"
   },
   {
+   "venue_id": "casino-linz-linz",
+   "date": "2026-12-30",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-30-bad-beat-jackpot-linz"
+  },
+  {
    "venue_id": "casino-velden-velden-am-worthersee",
    "date": "2026-12-30",
    "time": "21:00",
@@ -6552,6 +6816,18 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-31-nlh-plo-bad-beat-jackpot-salzburg"
   },
   {
+   "venue_id": "casino-linz-linz",
+   "date": "2026-12-31",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-31-bad-beat-jackpot-linz"
+  },
+  {
    "venue_id": "banco-casino-bratislava-bratislava",
    "date": "2027-01-01",
    "time": "00:00",
@@ -6598,6 +6874,18 @@ window.PLE_DATA = {
    "guarantee_eur": null,
    "kind": "tournament",
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-01-king-of-cards-2027-day1-baden"
+  },
+  {
+   "venue_id": "casino-linz-linz",
+   "date": "2027-01-01",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-01-bad-beat-jackpot-linz"
   },
   {
    "venue_id": "casino-salzburg-salzburg",
@@ -6648,6 +6936,18 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-02-poker-neujahrsfestival-last-chance-satellite-main-event-salzburg"
   },
   {
+   "venue_id": "casino-linz-linz",
+   "date": "2027-01-02",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-02-bad-beat-jackpot-linz"
+  },
+  {
    "venue_id": "casino-salzburg-salzburg",
    "date": "2027-01-03",
    "time": "15:00",
@@ -6694,6 +6994,18 @@ window.PLE_DATA = {
    "guarantee_eur": null,
    "kind": "tournament",
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-03-poker-neujahrsfestival-freezeout-salzburg"
+  },
+  {
+   "venue_id": "casino-linz-linz",
+   "date": "2027-01-03",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-03-bad-beat-jackpot-linz"
   },
   {
    "venue_id": "casino-salzburg-salzburg",
@@ -6744,6 +7056,30 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-04-nlh-capt-seefeld-satellite-innsbruck-innsbruck"
   },
   {
+   "venue_id": "casino-linz-linz",
+   "date": "2027-01-04",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-04-bad-beat-jackpot-linz"
+  },
+  {
+   "venue_id": "casino-bregenz-bregenz",
+   "date": "2027-01-05",
+   "time": "17:00",
+   "name": "Der Klassiker zum Jahresbeginn",
+   "series": null,
+   "buy_in_eur": 120,
+   "buy_in_text": "€ 100 + 20",
+   "guarantee_eur": null,
+   "kind": "tournament",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-05-der-klassiker-zum-jahresbeginn-bregenz"
+  },
+  {
    "venue_id": "casino-baden-baden-bei-wien",
    "date": "2027-01-05",
    "time": "17:00",
@@ -6790,6 +7126,18 @@ window.PLE_DATA = {
    "guarantee_eur": null,
    "kind": "tournament",
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-05-nlh-capt-seefeld-satellite-innsbruck-innsbruck"
+  },
+  {
+   "venue_id": "casino-linz-linz",
+   "date": "2027-01-05",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-05-bad-beat-jackpot-linz"
   },
   {
    "venue_id": "casino-salzburg-salzburg",
@@ -6840,6 +7188,18 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-06-mittwochsturnier-beginner-classic-graz"
   },
   {
+   "venue_id": "casino-linz-linz",
+   "date": "2027-01-06",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-06-bad-beat-jackpot-linz"
+  },
+  {
    "venue_id": "casino-baden-baden-bei-wien",
    "date": "2027-01-07",
    "time": "17:00",
@@ -6886,6 +7246,18 @@ window.PLE_DATA = {
    "guarantee_eur": null,
    "kind": "tournament",
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-07-donnerstagsturnier-progressive-bounty-graz"
+  },
+  {
+   "venue_id": "casino-linz-linz",
+   "date": "2027-01-07",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-07-bad-beat-jackpot-linz"
   },
   {
    "venue_id": "casino-salzburg-salzburg",
@@ -6936,6 +7308,18 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-08-nlh-capt-seefeld-satellite-innsbruck-innsbruck"
   },
   {
+   "venue_id": "casino-linz-linz",
+   "date": "2027-01-08",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-08-bad-beat-jackpot-linz"
+  },
+  {
    "venue_id": "casino-innsbruck-innsbruck",
    "date": "2027-01-09",
    "time": "16:00",
@@ -6958,6 +7342,18 @@ window.PLE_DATA = {
    "guarantee_eur": null,
    "kind": "tournament",
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-09-eisprinz-eisprinzessin-freezeout-day-1-baden"
+  },
+  {
+   "venue_id": "casino-linz-linz",
+   "date": "2027-01-09",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-09-bad-beat-jackpot-linz"
   },
   {
    "venue_id": "casino-baden-baden-bei-wien",
@@ -6984,6 +7380,18 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-10-bounty-turnier-baden"
   },
   {
+   "venue_id": "casino-linz-linz",
+   "date": "2027-01-10",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-10-bad-beat-jackpot-linz"
+  },
+  {
    "venue_id": "casino-baden-baden-bei-wien",
    "date": "2027-01-11",
    "time": "18:00",
@@ -7006,6 +7414,18 @@ window.PLE_DATA = {
    "guarantee_eur": null,
    "kind": "tournament",
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-11-nlh-satellite-ticket-eur-1100-seefeld"
+  },
+  {
+   "venue_id": "casino-linz-linz",
+   "date": "2027-01-11",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-11-bad-beat-jackpot-linz"
   },
   {
    "venue_id": "casino-seefeld-seefeld-in-tirol",
@@ -7056,6 +7476,18 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-12-beginner-mit-double-re-entry-baden-1"
   },
   {
+   "venue_id": "casino-bregenz-bregenz",
+   "date": "2027-01-12",
+   "time": "18:30",
+   "name": "Low Budget Turbo",
+   "series": null,
+   "buy_in_eur": 90,
+   "buy_in_text": "€ 75 + 15",
+   "guarantee_eur": null,
+   "kind": "tournament",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-12-low-budget-turbo-bregenz"
+  },
+  {
    "venue_id": "casino-graz-graz",
    "date": "2027-01-12",
    "time": "19:00",
@@ -7066,6 +7498,18 @@ window.PLE_DATA = {
    "guarantee_eur": null,
    "kind": "tournament",
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-12-dienstagsturnier-newcomer-tuesday-graz"
+  },
+  {
+   "venue_id": "casino-linz-linz",
+   "date": "2027-01-12",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-12-bad-beat-jackpot-linz"
   },
   {
    "venue_id": "casino-salzburg-salzburg",
@@ -7164,6 +7608,18 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-13-mittwochsturnier-beginner-deepstack-graz"
   },
   {
+   "venue_id": "casino-linz-linz",
+   "date": "2027-01-13",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-13-bad-beat-jackpot-linz"
+  },
+  {
    "venue_id": "casino-salzburg-salzburg",
    "date": "2027-01-13",
    "time": "19:30",
@@ -7236,6 +7692,18 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-14-donnerstag-deepstack-baden"
   },
   {
+   "venue_id": "casino-bregenz-bregenz",
+   "date": "2027-01-14",
+   "time": "18:30",
+   "name": "Deepstack Turbo",
+   "series": null,
+   "buy_in_eur": 120,
+   "buy_in_text": "€ 100 + 20",
+   "guarantee_eur": null,
+   "kind": "tournament",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-14-deepstack-turbo-bregenz"
+  },
+  {
    "venue_id": "casino-graz-graz",
    "date": "2027-01-14",
    "time": "19:00",
@@ -7246,6 +7714,18 @@ window.PLE_DATA = {
    "guarantee_eur": null,
    "kind": "tournament",
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-14-donnerstagsturnier-deepstack-thursday-graz"
+  },
+  {
+   "venue_id": "casino-linz-linz",
+   "date": "2027-01-14",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-14-bad-beat-jackpot-linz"
   },
   {
    "venue_id": "casino-salzburg-salzburg",
@@ -7344,6 +7824,30 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-15-nlh-bounty-eur-50-seefeld"
   },
   {
+   "venue_id": "casino-bregenz-bregenz",
+   "date": "2027-01-15",
+   "time": "17:30",
+   "name": "Deepstack",
+   "series": null,
+   "buy_in_eur": 330,
+   "buy_in_text": "€ 300 + 30",
+   "guarantee_eur": null,
+   "kind": "tournament",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-15-deepstack-bregenz"
+  },
+  {
+   "venue_id": "casino-linz-linz",
+   "date": "2027-01-15",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-15-bad-beat-jackpot-linz"
+  },
+  {
    "venue_id": "banco-casino-bratislava-bratislava",
    "date": "2027-01-15",
    "time": "22:00",
@@ -7402,6 +7906,18 @@ window.PLE_DATA = {
    "guarantee_eur": null,
    "kind": "tournament",
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-16-saturday-night-poker-fever-baden"
+  },
+  {
+   "venue_id": "casino-linz-linz",
+   "date": "2027-01-16",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-16-bad-beat-jackpot-linz"
   },
   {
    "venue_id": "casino-seefeld-seefeld-in-tirol",
@@ -7512,6 +8028,18 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-17-omaha-tag-cash-game-baden"
   },
   {
+   "venue_id": "casino-linz-linz",
+   "date": "2027-01-17",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-17-bad-beat-jackpot-linz"
+  },
+  {
    "venue_id": "casino-seefeld-seefeld-in-tirol",
    "date": "2027-01-17",
    "time": "20:00",
@@ -7570,6 +8098,18 @@ window.PLE_DATA = {
    "guarantee_eur": null,
    "kind": "tournament",
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-18-beginner-baden"
+  },
+  {
+   "venue_id": "casino-linz-linz",
+   "date": "2027-01-18",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-18-bad-beat-jackpot-linz"
   },
   {
    "venue_id": "casino-seefeld-seefeld-in-tirol",
@@ -7644,6 +8184,18 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-19-beginner-mit-double-re-entry-baden"
   },
   {
+   "venue_id": "casino-bregenz-bregenz",
+   "date": "2027-01-19",
+   "time": "18:30",
+   "name": "Low Budget Turbo",
+   "series": null,
+   "buy_in_eur": 90,
+   "buy_in_text": "€ 75 + 15",
+   "guarantee_eur": null,
+   "kind": "tournament",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-19-low-budget-turbo-bregenz"
+  },
+  {
    "venue_id": "casino-graz-graz",
    "date": "2027-01-19",
    "time": "19:00",
@@ -7654,6 +8206,18 @@ window.PLE_DATA = {
    "guarantee_eur": null,
    "kind": "tournament",
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-19-dienstagsturnier-newcomer-bounty-graz"
+  },
+  {
+   "venue_id": "casino-linz-linz",
+   "date": "2027-01-19",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-19-bad-beat-jackpot-linz"
   },
   {
    "venue_id": "casino-salzburg-salzburg",
@@ -7740,6 +8304,18 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-20-mittwochsturnier-beginner-turbo-bounty-graz"
   },
   {
+   "venue_id": "casino-linz-linz",
+   "date": "2027-01-20",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-20-bad-beat-jackpot-linz"
+  },
+  {
    "venue_id": "casino-salzburg-salzburg",
    "date": "2027-01-20",
    "time": "19:30",
@@ -7812,6 +8388,18 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-21-donnerstag-deepstack-baden"
   },
   {
+   "venue_id": "casino-bregenz-bregenz",
+   "date": "2027-01-21",
+   "time": "18:30",
+   "name": "Deepstack Turbo",
+   "series": null,
+   "buy_in_eur": 120,
+   "buy_in_text": "€ 100 + 20",
+   "guarantee_eur": null,
+   "kind": "tournament",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-21-deepstack-turbo-bregenz"
+  },
+  {
    "venue_id": "casino-graz-graz",
    "date": "2027-01-21",
    "time": "19:00",
@@ -7822,6 +8410,18 @@ window.PLE_DATA = {
    "guarantee_eur": null,
    "kind": "tournament",
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-21-donnerstagsturnier-classic-bounty-graz"
+  },
+  {
+   "venue_id": "casino-linz-linz",
+   "date": "2027-01-21",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-21-bad-beat-jackpot-linz"
   },
   {
    "venue_id": "casino-salzburg-salzburg",
@@ -7884,6 +8484,30 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-22-freitags-freezeout-baden"
   },
   {
+   "venue_id": "casino-bregenz-bregenz",
+   "date": "2027-01-22",
+   "time": "17:30",
+   "name": "Klassiker",
+   "series": null,
+   "buy_in_eur": 190,
+   "buy_in_text": "€ 165 + 25",
+   "guarantee_eur": null,
+   "kind": "tournament",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-22-klassiker-bregenz"
+  },
+  {
+   "venue_id": "casino-linz-linz",
+   "date": "2027-01-22",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-22-bad-beat-jackpot-linz"
+  },
+  {
    "venue_id": "casino-seefeld-seefeld-in-tirol",
    "date": "2027-01-23",
    "time": "12:30",
@@ -7930,6 +8554,18 @@ window.PLE_DATA = {
    "guarantee_eur": null,
    "kind": "tournament",
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-23-saturday-night-poker-fever-baden"
+  },
+  {
+   "venue_id": "casino-linz-linz",
+   "date": "2027-01-23",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-23-bad-beat-jackpot-linz"
   },
   {
    "venue_id": "casino-seefeld-seefeld-in-tirol",
@@ -7992,6 +8628,18 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-24-omaha-tag-plo-bounty-turnier-baden"
   },
   {
+   "venue_id": "casino-linz-linz",
+   "date": "2027-01-24",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-24-bad-beat-jackpot-linz"
+  },
+  {
    "venue_id": "casino-baden-baden-bei-wien",
    "date": "2027-01-25",
    "time": "18:00",
@@ -8014,6 +8662,18 @@ window.PLE_DATA = {
    "guarantee_eur": null,
    "kind": "tournament",
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-25-nlh-satellite-wochenturnier-innsbruck"
+  },
+  {
+   "venue_id": "casino-linz-linz",
+   "date": "2027-01-25",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-25-bad-beat-jackpot-linz"
   },
   {
    "venue_id": "casino-baden-baden-bei-wien",
@@ -8040,6 +8700,18 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-26-nlh-beginner-wochenturnier-innsbruck"
   },
   {
+   "venue_id": "casino-bregenz-bregenz",
+   "date": "2027-01-26",
+   "time": "18:30",
+   "name": "Low Budget Bounty",
+   "series": null,
+   "buy_in_eur": 120,
+   "buy_in_text": "€ 100 + 20",
+   "guarantee_eur": null,
+   "kind": "tournament",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-26-low-budget-bounty-bregenz"
+  },
+  {
    "venue_id": "casino-graz-graz",
    "date": "2027-01-26",
    "time": "19:00",
@@ -8050,6 +8722,18 @@ window.PLE_DATA = {
    "guarantee_eur": null,
    "kind": "tournament",
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-26-dienstagsturnier-newcomer-mystery-bounty-graz"
+  },
+  {
+   "venue_id": "casino-linz-linz",
+   "date": "2027-01-26",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-26-bad-beat-jackpot-linz"
   },
   {
    "venue_id": "casino-salzburg-salzburg",
@@ -8100,6 +8784,18 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-27-mittwochsturnier-beginner-big-stack-freezout-graz"
   },
   {
+   "venue_id": "casino-linz-linz",
+   "date": "2027-01-27",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-27-bad-beat-jackpot-linz"
+  },
+  {
    "venue_id": "casino-salzburg-salzburg",
    "date": "2027-01-27",
    "time": "19:30",
@@ -8110,30 +8806,6 @@ window.PLE_DATA = {
    "guarantee_eur": 2000,
    "kind": "tournament",
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-27-poker-mittwoch-nlh-salzburg"
-  },
-  {
-   "venue_id": "casino-baden-baden-bei-wien",
-   "date": "2027-01-28",
-   "time": "18:00",
-   "name": "Donnerstag Deepstack",
-   "series": null,
-   "buy_in_eur": 120,
-   "buy_in_text": "€ 100 + 20",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-28-donnerstag-deepstack-baden"
-  },
-  {
-   "venue_id": "casino-innsbruck-innsbruck",
-   "date": "2027-01-28",
-   "time": "18:20",
-   "name": "Mix Game NLH/PLO Wochenturnier",
-   "series": null,
-   "buy_in_eur": 60,
-   "buy_in_text": "€ 50 + 10",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-28-mix-game-nlh-plo-wochenturnier-innsbruck"
   },
   {
    "venue_id": "casino-linz-linz",
@@ -8170,378 +8842,6 @@ window.PLE_DATA = {
    "guarantee_eur": null,
    "kind": "tournament",
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-28-poker-donnerstag-pot-limit-omaha-salzburg"
-  },
-  {
-   "venue_id": "casino-linz-linz",
-   "date": "2027-01-29",
-   "time": "17:00",
-   "name": "CAPT Major Day 1",
-   "series": "CAPT",
-   "buy_in_eur": 330,
-   "buy_in_text": "€ 300 + 30",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-29-capt-major-day-1-linz"
-  },
-  {
-   "venue_id": "casino-seefeld-seefeld-in-tirol",
-   "date": "2027-01-29",
-   "time": "17:00",
-   "name": "Winter Cash Game Special",
-   "series": null,
-   "buy_in_eur": null,
-   "buy_in_text": null,
-   "guarantee_eur": null,
-   "kind": "cash",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-29-winter-cash-game-special-seefeld"
-  },
-  {
-   "venue_id": "casino-baden-baden-bei-wien",
-   "date": "2027-01-29",
-   "time": "17:00",
-   "name": "Freitags Freezeout",
-   "series": null,
-   "buy_in_eur": 120,
-   "buy_in_text": "€ 100 + 20",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-29-freitags-freezeout-baden"
-  },
-  {
-   "venue_id": "casino-innsbruck-innsbruck",
-   "date": "2027-01-29",
-   "time": "17:20",
-   "name": "NLH Weekender Classic Wochenturnier",
-   "series": null,
-   "buy_in_eur": 60,
-   "buy_in_text": "€ 50 + 10",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-29-nlh-weekender-classic-wochenturnier-innsbruck"
-  },
-  {
-   "venue_id": "casino-seefeld-seefeld-in-tirol",
-   "date": "2027-01-30",
-   "time": "17:00",
-   "name": "Winter Cash Game Special",
-   "series": null,
-   "buy_in_eur": null,
-   "buy_in_text": null,
-   "guarantee_eur": null,
-   "kind": "cash",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-30-winter-cash-game-special-seefeld"
-  },
-  {
-   "venue_id": "casino-baden-baden-bei-wien",
-   "date": "2027-01-30",
-   "time": "17:00",
-   "name": "CAPT Major | Day 1",
-   "series": "CAPT",
-   "buy_in_eur": 330,
-   "buy_in_text": "€ 300 + 30",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-30-capt-major-day-1-baden"
-  },
-  {
-   "venue_id": "casino-seefeld-seefeld-in-tirol",
-   "date": "2027-01-30",
-   "time": "17:20",
-   "name": "Saturday Poker Challenge | NLH Deepstack XL",
-   "series": null,
-   "buy_in_eur": 120,
-   "buy_in_text": "€ 100 + 20",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-30-saturday-poker-challenge-nlh-deepstack-xl-seefeld"
-  },
-  {
-   "venue_id": "casino-baden-baden-bei-wien",
-   "date": "2027-01-31",
-   "time": "18:00",
-   "name": "Omaha Tag - Cash Game",
-   "series": null,
-   "buy_in_eur": null,
-   "buy_in_text": null,
-   "guarantee_eur": null,
-   "kind": "cash",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-31-omaha-tag-cash-game-baden"
-  },
-  {
-   "venue_id": "casino-baden-baden-bei-wien",
-   "date": "2027-01-31",
-   "time": "18:00",
-   "name": "Omaha Tag - PLO Bounty Turnier",
-   "series": null,
-   "buy_in_eur": 120,
-   "buy_in_text": "€ 100 + 20",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-31-omaha-tag-plo-bounty-turnier-baden"
-  },
-  {
-   "venue_id": "casino-baden-baden-bei-wien",
-   "date": "2027-02-01",
-   "time": "18:00",
-   "name": "Beginner",
-   "series": null,
-   "buy_in_eur": 60,
-   "buy_in_text": "€ 50 + 10",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-01-beginner-baden"
-  },
-  {
-   "venue_id": "casino-innsbruck-innsbruck",
-   "date": "2027-02-01",
-   "time": "18:20",
-   "name": "NLH Satellite Wochenturnier",
-   "series": null,
-   "buy_in_eur": 48,
-   "buy_in_text": "€ 40 + 8",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-01-nlh-satellite-wochenturnier-innsbruck"
-  },
-  {
-   "venue_id": "casino-baden-baden-bei-wien",
-   "date": "2027-02-02",
-   "time": "18:00",
-   "name": "Beginner mit Double Re-entry",
-   "series": null,
-   "buy_in_eur": 60,
-   "buy_in_text": "€ 50 + 10",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-02-beginner-mit-double-re-entry-baden"
-  },
-  {
-   "venue_id": "casino-innsbruck-innsbruck",
-   "date": "2027-02-02",
-   "time": "18:20",
-   "name": "NLH Beginner Wochenturnier",
-   "series": null,
-   "buy_in_eur": 36,
-   "buy_in_text": "€ 30 + 6",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-02-nlh-beginner-wochenturnier-innsbruck"
-  },
-  {
-   "venue_id": "casino-salzburg-salzburg",
-   "date": "2027-02-02",
-   "time": "19:30",
-   "name": "Poker Dienstag",
-   "series": null,
-   "buy_in_eur": 120,
-   "buy_in_text": "€ 100 + 20",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-02-poker-dienstag-salzburg"
-  },
-  {
-   "venue_id": "casino-innsbruck-innsbruck",
-   "date": "2027-02-03",
-   "time": "18:00",
-   "name": "NLH Deepstack XL",
-   "series": "Pokermania",
-   "buy_in_eur": 120,
-   "buy_in_text": "€ 100 + 20",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-03-nlh-deepstack-xl-innsbruck"
-  },
-  {
-   "venue_id": "casino-baden-baden-bei-wien",
-   "date": "2027-02-03",
-   "time": "18:00",
-   "name": "Surrender Turnier",
-   "series": null,
-   "buy_in_eur": 60,
-   "buy_in_text": "€ 50 + 10",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-03-surrender-turnier-baden"
-  },
-  {
-   "venue_id": "casino-salzburg-salzburg",
-   "date": "2027-02-03",
-   "time": "19:30",
-   "name": "Poker Mittwoch | NLH",
-   "series": null,
-   "buy_in_eur": 60,
-   "buy_in_text": "€ 50 + 10",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-03-poker-mittwoch-nlh-salzburg"
-  },
-  {
-   "venue_id": "casino-innsbruck-innsbruck",
-   "date": "2027-02-04",
-   "time": "17:00",
-   "name": "NLH Deepstack XXL",
-   "series": "Pokermania",
-   "buy_in_eur": 150,
-   "buy_in_text": "€ 130 + 20",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-04-nlh-deepstack-xxl-innsbruck"
-  },
-  {
-   "venue_id": "casino-baden-baden-bei-wien",
-   "date": "2027-02-04",
-   "time": "18:00",
-   "name": "Donnerstag Deepstack",
-   "series": null,
-   "buy_in_eur": 120,
-   "buy_in_text": "€ 100 + 20",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-04-donnerstag-deepstack-baden"
-  },
-  {
-   "venue_id": "casino-salzburg-salzburg",
-   "date": "2027-02-04",
-   "time": "19:30",
-   "name": "Poker Donnerstag | Classic Freezeout",
-   "series": null,
-   "buy_in_eur": 150,
-   "buy_in_text": "€ 130 + 20",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-04-poker-donnerstag-classic-freezeout-salzburg"
-  },
-  {
-   "venue_id": "casino-innsbruck-innsbruck",
-   "date": "2027-02-05",
-   "time": "17:00",
-   "name": "NLH Progressive Bounty €100",
-   "series": "Pokermania",
-   "buy_in_eur": 230,
-   "buy_in_text": "€ 200 + 30",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-05-nlh-progressive-bounty-eur100-innsbruck"
-  },
-  {
-   "venue_id": "casino-baden-baden-bei-wien",
-   "date": "2027-02-05",
-   "time": "17:00",
-   "name": "Freitags Freezeout",
-   "series": null,
-   "buy_in_eur": 120,
-   "buy_in_text": "€ 100 + 20",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-05-freitags-freezeout-baden"
-  },
-  {
-   "venue_id": "casino-salzburg-salzburg",
-   "date": "2027-02-05",
-   "time": "17:30",
-   "name": "CAPT Major Satellite",
-   "series": "CAPT",
-   "buy_in_eur": 36,
-   "buy_in_text": "€ 30 + 6",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-05-capt-major-satellite-salzburg"
-  },
-  {
-   "venue_id": "casino-salzburg-salzburg",
-   "date": "2027-02-06",
-   "time": "15:00",
-   "name": "CAPT Major | Day 1",
-   "series": "CAPT",
-   "buy_in_eur": 330,
-   "buy_in_text": "€ 300 + 30",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-06-capt-major-day-1-salzburg"
-  },
-  {
-   "venue_id": "casino-innsbruck-innsbruck",
-   "date": "2027-02-06",
-   "time": "17:00",
-   "name": "NLH Main Event",
-   "series": "Pokermania",
-   "buy_in_eur": 230,
-   "buy_in_text": "€ 200 + 30",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-06-nlh-main-event-innsbruck"
-  },
-  {
-   "venue_id": "casino-baden-baden-bei-wien",
-   "date": "2027-02-06",
-   "time": "17:00",
-   "name": "Saturday Night Poker Fever",
-   "series": null,
-   "buy_in_eur": 120,
-   "buy_in_text": "€ 100 + 20",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-06-saturday-night-poker-fever-baden"
-  },
-  {
-   "venue_id": "casino-baden-baden-bei-wien",
-   "date": "2027-02-07",
-   "time": "18:00",
-   "name": "Omaha Tag - Cash Game",
-   "series": null,
-   "buy_in_eur": null,
-   "buy_in_text": null,
-   "guarantee_eur": null,
-   "kind": "cash",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-07-omaha-tag-cash-game-baden"
-  },
-  {
-   "venue_id": "casino-baden-baden-bei-wien",
-   "date": "2027-02-07",
-   "time": "18:00",
-   "name": "Omaha Tag - PLO Bounty Turnier",
-   "series": null,
-   "buy_in_eur": 120,
-   "buy_in_text": "€ 100 + 20",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-07-omaha-tag-plo-bounty-turnier-baden"
-  },
-  {
-   "venue_id": "casino-baden-baden-bei-wien",
-   "date": "2027-02-08",
-   "time": "18:00",
-   "name": "Beginner",
-   "series": null,
-   "buy_in_eur": 60,
-   "buy_in_text": "€ 50 + 10",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-08-beginner-baden"
-  },
-  {
-   "venue_id": "casino-innsbruck-innsbruck",
-   "date": "2027-02-08",
-   "time": "18:20",
-   "name": "NLH Satellite Wochenturnier",
-   "series": null,
-   "buy_in_eur": 48,
-   "buy_in_text": "€ 40 + 8",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-08-nlh-satellite-wochenturnier-innsbruck"
-  },
-  {
-   "venue_id": "casino-innsbruck-innsbruck",
-   "date": "2027-02-08",
-   "time": "18:20",
-   "name": "NLH CAPT Innsbruck Satellite / 2 Tickets GTD € 1.100 (or 2x € 550)",
-   "series": "CAPT",
-   "buy_in_eur": 150,
-   "buy_in_text": "€ 130 + 20",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-08-nlh-capt-innsbruck-satellite-2-tickets-gtd-eur-1100-or-2x-eur-550-innsbruck"
   },
   {
    "venue_id": "banco-casino-bratislava-bratislava",
@@ -8633,14 +8933,14 @@ window.PLE_DATA = {
    "key": "banco_ba",
    "label": "Banco Casino Bratislava",
    "url": "https://www.bancocasino.sk/ba/sk/turnaje",
-   "fetched_at": "2026-12-04T17:34",
-   "rows": 85
+   "fetched_at": "2026-12-06T06:36",
+   "rows": 70
   },
   {
    "key": "casinos_at",
    "label": "Casinos Austria",
    "url": "https://www.casinos.at/events/poker-kalender",
-   "fetched_at": "2026-12-04T06:32",
+   "fetched_at": "2026-12-06T06:36",
    "rows": 360
   }
  ]
