@@ -1,6 +1,6 @@
-// Generato da scripts/build_data.py il 2026-12-07 06:33. Non modificare a mano.
+// Generato da scripts/build_data.py il 2026-12-07 07:04. Non modificare a mano.
 window.PLE_DATA = {
- "generated": "2026-12-07 06:33",
+ "generated": "2026-12-07 07:04",
  "festivals": [
   {
    "tour": "Malta Poker Festival",
@@ -1455,7 +1455,7 @@ window.PLE_DATA = {
    "id": "partypoker-tour-murcia-2026-11-30"
   },
   {
-   "festival": "People's Poker Tour Malta",
+   "festival": "People’s Poker Tour",
    "tour": null,
    "venue": "Portomaso Casino",
    "city": null,
@@ -1470,7 +1470,7 @@ window.PLE_DATA = {
     "https://www.eurorounders.com/pptnovagorica-december2026"
    ],
    "confidence": "medium",
-   "notes": "Estratto in automatico (modello gratis) da www.eurorounders.com il 2026-11-30; date e cifre verificate sul testo della pagina.",
+   "notes": "Estratto in automatico (modello gratis) da www.eurorounders.com il 2026-12-07; date e cifre verificate sul testo della pagina.",
    "events": [
     {
      "name": "Main Event",
@@ -1485,7 +1485,7 @@ window.PLE_DATA = {
      "id": "main-event"
     }
    ],
-   "id": "people-s-poker-tour-malta-2026-12-01"
+   "id": "peoples-poker-tour-2026-12-01"
   },
   {
    "festival": "People's Poker Tour Malta",
@@ -1609,7 +1609,7 @@ window.PLE_DATA = {
     "https://somuchpoker.com/events-calendar/ept/2026/ept-prague-2026"
    ],
    "confidence": "high",
-   "notes": "Include PokerStars Open Main Event 1.100 (2-7 dic, flight A-F), Qualifier WYS@50K/100K. Schedule ufficiale: https://www.pokerstarslive.com/ept/prague/schedule/ (non letto direttamente). Level 60 min Day 1, 90 min dal Day 2 (fonte somuchpoker). | Fonti discordanti su date/venue (una dice 25/11-6/12). Flights, guarantee, struttura non trovati. | Estratto in automatico (modello gratis) da www.pokerstarslive.com il 2026-11-30; date e cifre verificate sul testo della pagina. | Date dal calendario ufficiale PokerStars Live (lettura automatica). Sede, eventi e buy-in: vedi le altre fonti o il sito ufficiale.",
+   "notes": "Include PokerStars Open Main Event 1.100 (2-7 dic, flight A-F), Qualifier WYS@50K/100K. Schedule ufficiale: https://www.pokerstarslive.com/ept/prague/schedule/ (non letto direttamente). Level 60 min Day 1, 90 min dal Day 2 (fonte somuchpoker). | Fonti discordanti su date/venue (una dice 25/11-6/12). Flights, guarantee, struttura non trovati. | Estratto in automatico (modello gratis) da www.pokerstarslive.com il 2026-12-07; date e cifre verificate sul testo della pagina. | Date dal calendario ufficiale PokerStars Live (lettura automatica). Sede, eventi e buy-in: vedi le altre fonti o il sito ufficiale.",
    "events": [
     {
      "name": "EPT Main Event",
@@ -2211,7 +2211,7 @@ window.PLE_DATA = {
     "https://www.pokerstarslive.com/ept/paris/"
    ],
    "confidence": "medium",
-   "notes": "Estratto in automatico (modello gratis) da www.pokerstarslive.com il 2026-11-30; date e cifre verificate sul testo della pagina. | Date dal calendario ufficiale PokerStars Live (lettura automatica). Sede, eventi e buy-in: vedi le altre fonti o il sito ufficiale.",
+   "notes": "Estratto in automatico (modello gratis) da www.pokerstarslive.com il 2026-12-07; date e cifre verificate sul testo della pagina. | Date dal calendario ufficiale PokerStars Live (lettura automatica). Sede, eventi e buy-in: vedi le altre fonti o il sito ufficiale.",
    "events": [
     {
      "name": "Main Event",
@@ -2409,7 +2409,7 @@ window.PLE_DATA = {
     "https://www.pokerstarslive.com/ept/barcelona/"
    ],
    "confidence": "medium",
-   "notes": "Estratto in automatico (modello gratis) da www.pokerstarslive.com il 2026-11-30; date e cifre verificate sul testo della pagina.",
+   "notes": "Estratto in automatico (modello gratis) da www.pokerstarslive.com il 2026-12-07; date e cifre verificate sul testo della pagina.",
    "events": [
     {
      "name": "EPT Barcelona Main Event",
@@ -2442,7 +2442,7 @@ window.PLE_DATA = {
     "https://www.pokerstarslive.com/ept/malta/"
    ],
    "confidence": "medium",
-   "notes": "Estratto in automatico (modello gratis) da www.pokerstarslive.com il 2026-11-30; date e cifre verificate sul testo della pagina.",
+   "notes": "Estratto in automatico (modello gratis) da www.pokerstarslive.com il 2026-12-07; date e cifre verificate sul testo della pagina.",
    "events": [
     {
      "name": "Main Event",
@@ -8873,14 +8873,14 @@ window.PLE_DATA = {
    "key": "banco_ba",
    "label": "Banco Casino Bratislava",
    "url": "https://www.bancocasino.sk/ba/sk/turnaje",
-   "fetched_at": "2026-12-07T06:33",
+   "fetched_at": "2026-12-07T07:04",
    "rows": 65
   },
   {
    "key": "casinos_at",
    "label": "Casinos Austria",
    "url": "https://www.casinos.at/events/poker-kalender",
-   "fetched_at": "2026-12-07T06:33",
+   "fetched_at": "2026-12-07T07:04",
    "rows": 360
   }
  ]
