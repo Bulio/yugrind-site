@@ -1,6 +1,6 @@
-// Generato da scripts/build_data.py il 2026-12-06 17:33. Non modificare a mano.
+// Generato da scripts/build_data.py il 2026-12-07 06:33. Non modificare a mano.
 window.PLE_DATA = {
- "generated": "2026-12-06 17:33",
+ "generated": "2026-12-07 06:33",
  "festivals": [
   {
    "tour": "Malta Poker Festival",
@@ -3767,162 +3767,6 @@ window.PLE_DATA = {
   }
  ],
  "dated": [
-  {
-   "venue_id": "banco-casino-bratislava-bratislava",
-   "date": "2026-12-06",
-   "time": "10:00",
-   "name": "BCM Main Event Day 1/J Hyperturbo",
-   "series": null,
-   "buy_in_eur": 170,
-   "buy_in_text": null,
-   "guarantee_eur": 210000,
-   "kind": "tournament",
-   "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=162c46b3-6305-4f03-964e-7c77fdb06a3d"
-  },
-  {
-   "venue_id": "banco-casino-bratislava-bratislava",
-   "date": "2026-12-06",
-   "time": "12:30",
-   "name": "BCM Last Chance Flip ´n´ Go to Main Event",
-   "series": null,
-   "buy_in_eur": 170,
-   "buy_in_text": null,
-   "guarantee_eur": 210000,
-   "kind": "tournament",
-   "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=fe7622e2-a8a4-40ae-9cf4-d35e920ed539"
-  },
-  {
-   "venue_id": "casino-bregenz-bregenz",
-   "date": "2026-12-06",
-   "time": "14:00",
-   "name": "NLH XMAS Main Event, Final Day",
-   "series": "Pokermania",
-   "buy_in_eur": 550,
-   "buy_in_text": "€ 500 + 50",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-06-nlh-xmas-main-event-day-2-kopie-1-bregenz"
-  },
-  {
-   "venue_id": "casino-bregenz-bregenz",
-   "date": "2026-12-06",
-   "time": "15:00",
-   "name": "NLH XMAS Weekender",
-   "series": "Pokermania",
-   "buy_in_eur": 230,
-   "buy_in_text": "€ 200 + 30",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-06-nlh-xmas-weekender-kopie-1-bregenz"
-  },
-  {
-   "venue_id": "banco-casino-bratislava-bratislava",
-   "date": "2026-12-06",
-   "time": "16:00",
-   "name": "BCM Main Event Day 2",
-   "series": null,
-   "buy_in_eur": 170,
-   "buy_in_text": null,
-   "guarantee_eur": 210000,
-   "kind": "tournament",
-   "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=24e9997c-c667-48dd-911f-2d34408512fc"
-  },
-  {
-   "venue_id": "casino-baden-baden-bei-wien",
-   "date": "2026-12-06",
-   "time": "17:00",
-   "name": "Nikolaus Freezeout",
-   "series": null,
-   "buy_in_eur": 230,
-   "buy_in_text": "€ 200 + 30",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-06-nikolaus-freezeout-baden"
-  },
-  {
-   "venue_id": "casino-salzburg-salzburg",
-   "date": "2026-12-06",
-   "time": "17:30",
-   "name": "Poker CUP Salzburg Finale",
-   "series": null,
-   "buy_in_eur": null,
-   "buy_in_text": null,
-   "guarantee_eur": 15000,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-06-poker-cup-salzburg-finale-salzburg"
-  },
-  {
-   "venue_id": "casino-salzburg-salzburg",
-   "date": "2026-12-06",
-   "time": "17:30",
-   "name": "NLH | PLO Early Bird Bonus",
-   "series": null,
-   "buy_in_eur": 100,
-   "buy_in_text": "€ 100",
-   "guarantee_eur": null,
-   "kind": "cash",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-06-nlh-plo-early-bird-bonus-salzburg"
-  },
-  {
-   "venue_id": "casino-salzburg-salzburg",
-   "date": "2026-12-06",
-   "time": "17:30",
-   "name": "NLH | PLO Bad Beat Jackpot",
-   "series": null,
-   "buy_in_eur": 100,
-   "buy_in_text": "€ 100",
-   "guarantee_eur": null,
-   "kind": "cash",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-06-nlh-plo-bad-beat-jackpot-salzburg"
-  },
-  {
-   "venue_id": "banco-casino-bratislava-bratislava",
-   "date": "2026-12-06",
-   "time": "18:00",
-   "name": "BCM NLH Mystery Bounty (125€+100€ BOUNTY)",
-   "series": null,
-   "buy_in_eur": 125,
-   "buy_in_text": "100€ + 25€",
-   "guarantee_eur": 10000,
-   "kind": "tournament",
-   "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=d88e9c29-0984-40ba-bf40-882252d49ffd"
-  },
-  {
-   "venue_id": "casino-linz-linz",
-   "date": "2026-12-06",
-   "time": "19:00",
-   "name": "Bad Beat Jackpot",
-   "series": null,
-   "buy_in_eur": null,
-   "buy_in_text": null,
-   "guarantee_eur": null,
-   "kind": "cash",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-06-bad-beat-jackpot-linz"
-  },
-  {
-   "venue_id": "banco-casino-bratislava-bratislava",
-   "date": "2026-12-06",
-   "time": "20:00",
-   "name": "PLO Masters PLO 4/5/6 (7-max)",
-   "series": null,
-   "buy_in_eur": 60,
-   "buy_in_text": "50€ + 10€",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=2650a515-60ab-4fa3-8a02-3d5c90c22085"
-  },
-  {
-   "venue_id": "casino-linz-linz",
-   "date": "2026-12-06",
-   "time": "24:00",
-   "name": "Poker Adventkalender Cash Game Aktion",
-   "series": null,
-   "buy_in_eur": null,
-   "buy_in_text": null,
-   "guarantee_eur": null,
-   "kind": "cash",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-06-poker-adventkalender-cash-game-aktion-linz"
-  },
   {
    "venue_id": "banco-casino-bratislava-bratislava",
    "date": "2026-12-07",
@@ -8808,6 +8652,42 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-27-poker-mittwoch-nlh-salzburg"
   },
   {
+   "venue_id": "casino-baden-baden-bei-wien",
+   "date": "2027-01-28",
+   "time": "18:00",
+   "name": "Donnerstag Deepstack",
+   "series": null,
+   "buy_in_eur": 120,
+   "buy_in_text": "€ 100 + 20",
+   "guarantee_eur": null,
+   "kind": "tournament",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-28-donnerstag-deepstack-baden"
+  },
+  {
+   "venue_id": "casino-innsbruck-innsbruck",
+   "date": "2027-01-28",
+   "time": "18:20",
+   "name": "Mix Game NLH/PLO Wochenturnier",
+   "series": null,
+   "buy_in_eur": 60,
+   "buy_in_text": "€ 50 + 10",
+   "guarantee_eur": null,
+   "kind": "tournament",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-28-mix-game-nlh-plo-wochenturnier-innsbruck"
+  },
+  {
+   "venue_id": "casino-bregenz-bregenz",
+   "date": "2027-01-28",
+   "time": "18:30",
+   "name": "DST Bounty",
+   "series": null,
+   "buy_in_eur": 190,
+   "buy_in_text": "€ 165 + 25",
+   "guarantee_eur": null,
+   "kind": "tournament",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-28-dst-bounty-bregenz"
+  },
+  {
    "venue_id": "casino-linz-linz",
    "date": "2027-01-28",
    "time": "19:00",
@@ -8832,6 +8712,18 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-28-donnerstagsturnier-classic-thursday-graz"
   },
   {
+   "venue_id": "casino-linz-linz",
+   "date": "2027-01-28",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-28-bad-beat-jackpot-linz"
+  },
+  {
    "venue_id": "casino-salzburg-salzburg",
    "date": "2027-01-28",
    "time": "19:30",
@@ -8842,6 +8734,54 @@ window.PLE_DATA = {
    "guarantee_eur": null,
    "kind": "tournament",
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-28-poker-donnerstag-pot-limit-omaha-salzburg"
+  },
+  {
+   "venue_id": "casino-linz-linz",
+   "date": "2027-01-29",
+   "time": "17:00",
+   "name": "CAPT Major Day 1",
+   "series": "CAPT",
+   "buy_in_eur": 330,
+   "buy_in_text": "€ 300 + 30",
+   "guarantee_eur": null,
+   "kind": "tournament",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-29-capt-major-day-1-linz"
+  },
+  {
+   "venue_id": "casino-seefeld-seefeld-in-tirol",
+   "date": "2027-01-29",
+   "time": "17:00",
+   "name": "Winter Cash Game Special",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-29-winter-cash-game-special-seefeld"
+  },
+  {
+   "venue_id": "casino-baden-baden-bei-wien",
+   "date": "2027-01-29",
+   "time": "17:00",
+   "name": "Freitags Freezeout",
+   "series": null,
+   "buy_in_eur": 120,
+   "buy_in_text": "€ 100 + 20",
+   "guarantee_eur": null,
+   "kind": "tournament",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-29-freitags-freezeout-baden"
+  },
+  {
+   "venue_id": "casino-innsbruck-innsbruck",
+   "date": "2027-01-29",
+   "time": "17:20",
+   "name": "NLH Weekender Classic Wochenturnier",
+   "series": null,
+   "buy_in_eur": 60,
+   "buy_in_text": "€ 50 + 10",
+   "guarantee_eur": null,
+   "kind": "tournament",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-29-nlh-weekender-classic-wochenturnier-innsbruck"
   },
   {
    "venue_id": "banco-casino-bratislava-bratislava",
@@ -8933,14 +8873,14 @@ window.PLE_DATA = {
    "key": "banco_ba",
    "label": "Banco Casino Bratislava",
    "url": "https://www.bancocasino.sk/ba/sk/turnaje",
-   "fetched_at": "2026-12-06T17:33",
-   "rows": 70
+   "fetched_at": "2026-12-07T06:33",
+   "rows": 65
   },
   {
    "key": "casinos_at",
    "label": "Casinos Austria",
    "url": "https://www.casinos.at/events/poker-kalender",
-   "fetched_at": "2026-12-06T17:32",
+   "fetched_at": "2026-12-07T06:33",
    "rows": 360
   }
  ]
