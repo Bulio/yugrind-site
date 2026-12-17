@@ -1,6 +1,6 @@
-// Generato da scripts/build_data.py il 2026-12-17 06:30. Non modificare a mano.
+// Generato da scripts/build_data.py il 2026-12-17 17:33. Non modificare a mano.
 window.PLE_DATA = {
- "generated": "2026-12-17 06:30",
+ "generated": "2026-12-17 17:33",
  "festivals": [
   {
    "tour": "Malta Poker Festival",
@@ -2296,7 +2296,7 @@ window.PLE_DATA = {
    "timezone": "Europe/Monaco",
    "venue": null,
    "start_date": "2027-04-21",
-   "end_date": "2027-05-02",
+   "end_date": "2027-05-01",
    "website": "https://www.pokerstarslive.com/ept/montecarlo/",
    "source_urls": [
     "https://www.pokerstarslive.com/ept/montecarlo/"
@@ -4004,8 +4004,8 @@ window.PLE_DATA = {
    "time": "19:00",
    "name": "#10 EvBets Fish ´n´ Go ROYAL CLUB",
    "series": null,
-   "buy_in_eur": 100,
-   "buy_in_text": "90€ + 10€",
+   "buy_in_eur": 150,
+   "buy_in_text": "125€ + 25€",
    "guarantee_eur": null,
    "kind": "tournament",
    "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=93b21c80-95f3-4904-8033-34c3e96a69fa"
@@ -6713,6 +6713,18 @@ window.PLE_DATA = {
   {
    "venue_id": "banco-casino-bratislava-bratislava",
    "date": "2027-01-14",
+   "time": "14:00",
+   "name": "#6 Satellite to PLO Masters ME (5x 250€ Ticket GTD)",
+   "series": null,
+   "buy_in_eur": 35,
+   "buy_in_text": "30€ + 5€",
+   "guarantee_eur": 1250,
+   "kind": "tournament",
+   "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=2ae32552-114c-4fdb-aed8-eba9a4c9b859"
+  },
+  {
+   "venue_id": "banco-casino-bratislava-bratislava",
+   "date": "2027-01-14",
    "time": "15:00",
    "name": "#2 BCM Main Event Day 1/C",
    "series": null,
@@ -8857,6 +8869,174 @@ window.PLE_DATA = {
    "guarantee_eur": null,
    "kind": "tournament",
    "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=293176b9-6920-45f2-be9f-e261822d118d"
+  },
+  {
+   "venue_id": "banco-casino-bratislava-bratislava",
+   "date": "2027-02-15",
+   "time": "18:00",
+   "name": "#1 WPPC Mystery Bounty Main Event Day 1/A",
+   "series": null,
+   "buy_in_eur": 150,
+   "buy_in_text": "75€ + 75€",
+   "guarantee_eur": 250000,
+   "kind": "tournament",
+   "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=c925ee3c-62ca-43a3-9eea-5cf86949f057"
+  },
+  {
+   "venue_id": "banco-casino-bratislava-bratislava",
+   "date": "2027-02-16",
+   "time": "18:00",
+   "name": "#1 WPPC Mystery Bounty Main Event Day 1/B",
+   "series": null,
+   "buy_in_eur": 150,
+   "buy_in_text": "75€ + 75€",
+   "guarantee_eur": 250000,
+   "kind": "tournament",
+   "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=5df43315-7614-42e3-86b1-4f74eaeb64da"
+  },
+  {
+   "venue_id": "banco-casino-bratislava-bratislava",
+   "date": "2027-02-17",
+   "time": "18:00",
+   "name": "#1 WPPC Mystery Bounty Main Event Day 1/C",
+   "series": null,
+   "buy_in_eur": 150,
+   "buy_in_text": "75€ + 75€",
+   "guarantee_eur": 250000,
+   "kind": "tournament",
+   "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=a3353360-b75c-4eb5-a12e-02172cc09c7e"
+  },
+  {
+   "venue_id": "banco-casino-bratislava-bratislava",
+   "date": "2027-02-17",
+   "time": "23:00",
+   "name": "#1 WPPC Mystery Bounty Main Event Day 1/D Turbo",
+   "series": null,
+   "buy_in_eur": 150,
+   "buy_in_text": "75€ + 75€",
+   "guarantee_eur": 250000,
+   "kind": "tournament",
+   "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=55ac5d3e-bedd-43fc-bf8e-d5feac4357a5"
+  },
+  {
+   "venue_id": "banco-casino-bratislava-bratislava",
+   "date": "2027-02-18",
+   "time": "12:00",
+   "name": "#1 WPPC Mystery Bounty Main Event Day 1/E",
+   "series": null,
+   "buy_in_eur": 150,
+   "buy_in_text": "75€ + 75€",
+   "guarantee_eur": 250000,
+   "kind": "tournament",
+   "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=b5d02e96-fdbb-4b09-a424-a0fb07f92836"
+  },
+  {
+   "venue_id": "banco-casino-bratislava-bratislava",
+   "date": "2027-02-18",
+   "time": "17:00",
+   "name": "#1 WPPC Mystery Bounty Main Event Day 1/F",
+   "series": null,
+   "buy_in_eur": 150,
+   "buy_in_text": "75€ + 75€",
+   "guarantee_eur": 250000,
+   "kind": "tournament",
+   "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=f4eb993f-e8ce-408f-9223-de823649ad6d"
+  },
+  {
+   "venue_id": "banco-casino-bratislava-bratislava",
+   "date": "2027-02-18",
+   "time": "22:00",
+   "name": "#1 WPPC Mystery Bounty Main Event Day 1/G Turbo",
+   "series": null,
+   "buy_in_eur": 150,
+   "buy_in_text": "75€ + 75€",
+   "guarantee_eur": 250000,
+   "kind": "tournament",
+   "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=d7ea1a87-83c7-4fc9-afe2-583c0b398cc0"
+  },
+  {
+   "venue_id": "banco-casino-bratislava-bratislava",
+   "date": "2027-02-19",
+   "time": "12:00",
+   "name": "#1 WPPC Mystery Bounty Main Event Day 1/H",
+   "series": null,
+   "buy_in_eur": 150,
+   "buy_in_text": "75€ + 75€",
+   "guarantee_eur": 250000,
+   "kind": "tournament",
+   "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=045143ef-3adb-4c07-a7ae-27600d5ddfc5"
+  },
+  {
+   "venue_id": "banco-casino-bratislava-bratislava",
+   "date": "2027-02-19",
+   "time": "17:00",
+   "name": "#1 WPPC Mystery Bounty Main Event Day 1/I",
+   "series": null,
+   "buy_in_eur": 150,
+   "buy_in_text": "75€ + 75€",
+   "guarantee_eur": 250000,
+   "kind": "tournament",
+   "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=21bb4680-90b4-4712-a48e-93ae969e76cd"
+  },
+  {
+   "venue_id": "banco-casino-bratislava-bratislava",
+   "date": "2027-02-19",
+   "time": "22:00",
+   "name": "#1 WPPC Mystery Bounty Main Event Day 1/J Turbo",
+   "series": null,
+   "buy_in_eur": 150,
+   "buy_in_text": "75€ + 75€",
+   "guarantee_eur": 250000,
+   "kind": "tournament",
+   "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=b0701fcb-bca8-4c61-af23-fd1f664a0e77"
+  },
+  {
+   "venue_id": "banco-casino-bratislava-bratislava",
+   "date": "2027-02-20",
+   "time": "12:00",
+   "name": "#1 WPPC Mystery Bounty Main Event Day 1/K",
+   "series": null,
+   "buy_in_eur": 150,
+   "buy_in_text": "75€ + 75€",
+   "guarantee_eur": 250000,
+   "kind": "tournament",
+   "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=a8590e77-4749-4848-a27b-e389f8b198a9"
+  },
+  {
+   "venue_id": "banco-casino-bratislava-bratislava",
+   "date": "2027-02-20",
+   "time": "17:00",
+   "name": "#1 WPPC Mystery Bounty Main Event Day 1/L",
+   "series": null,
+   "buy_in_eur": 150,
+   "buy_in_text": "75€ + 75€",
+   "guarantee_eur": 250000,
+   "kind": "tournament",
+   "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=a8e5104f-92a6-490b-bfd2-b93cd1d68147"
+  },
+  {
+   "venue_id": "banco-casino-bratislava-bratislava",
+   "date": "2027-02-20",
+   "time": "22:00",
+   "name": "#1 WPPC Mystery Bounty Main Event Day 1/M Turbo",
+   "series": null,
+   "buy_in_eur": 150,
+   "buy_in_text": "75€ + 75€",
+   "guarantee_eur": 250000,
+   "kind": "tournament",
+   "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=c94ecca1-de13-41d3-96ec-f50db3420659"
+  },
+  {
+   "venue_id": "banco-casino-bratislava-bratislava",
+   "date": "2027-02-21",
+   "time": "14:00",
+   "name": "#1 WPPC Mystery Bounty Main Event Day 2",
+   "series": null,
+   "buy_in_eur": 150,
+   "buy_in_text": "75€ + 75€",
+   "guarantee_eur": 250000,
+   "kind": "tournament",
+   "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=c3e3ce7c-79b1-49c5-990b-c67c279bc75f"
   }
  ],
  "sources": [
@@ -8864,14 +9044,14 @@ window.PLE_DATA = {
    "key": "banco_ba",
    "label": "Banco Casino Bratislava",
    "url": "https://www.bancocasino.sk/ba/sk/turnaje",
-   "fetched_at": "2026-12-17T06:30",
-   "rows": 71
+   "fetched_at": "2026-12-17T17:33",
+   "rows": 86
   },
   {
    "key": "casinos_at",
    "label": "Casinos Austria",
    "url": "https://www.casinos.at/events/poker-kalender",
-   "fetched_at": "2026-12-17T01:25",
+   "fetched_at": "2026-12-17T17:32",
    "rows": 360
   }
  ]
