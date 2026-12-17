@@ -323,7 +323,8 @@
       ["car", "Auto a noleggio", `https://www.google.com/search?q=${enc("noleggio auto " + f.city)}`, "Comodo per i casinò fuori città"],
     ];
     const me = f.events ? mainEvent(f) : null;
-    return `<div class="actions">${L.map(([i, t, u, s]) => `<a class="action" href="${u}" target="_blank" rel="noopener sponsored">${icon(i)}<b>${t}</b><small>${s}</small></a>`).join("")}</div>
+    return `<div class="actions">${L.map(([i, t, u, s]) => `<a class="action" href="${u}" target="_blank" rel="noopener">${icon(i)}<b>${t}</b><small>${s}</small></a>`).join("")}</div>
+      <p class="meta" style="margin:8px 0 0">Sono link a normali ricerche su altri siti: YUGRIND non riceve compensi quando li usi. Lì valgono le loro regole sulla privacy.</p>
       <div class="box" style="margin-top:12px"><h3>${icon("ticket")} Quanto mi costa il viaggio?</h3>
         <form class="grid2" id="budget">
           <label class="f">Buy-in €<input type="number" inputmode="numeric" min="0" data-k="bi" value="${me && me.buy_in_eur != null ? me.buy_in_eur : ""}"></label>
@@ -600,6 +601,8 @@
       ["Cosa vuol dire «stima» sul clock?", "Il livello è calcolato dall'orario d'inizio e dalla durata dei livelli pubblicata. Le pause non sono note, quindi il torneo reale può essere un po' indietro. Quando arriva un dato dalla sala o da un giocatore, la stima si corregge."],
       ["Serve un account?", "No. Piano e diario restano su questo dispositivo. L'account, quando arriverà, servirà solo a ritrovarli su altri dispositivi e a ricevere avvisi."],
       ["Gestisco una sala: come appaio in diretta?", "Il clock YUGRIND per le sale è gratuito: lo proietti sullo schermo e i tuoi tornei appaiono qui con livello, entries e rimasti in tempo reale. Scrivici a info@yugrind.com."],
+      ["Guadagnate con i link o con la pubblicità?", "Oggi no: niente pubblicità, niente link di affiliazione, nessun compenso. Se cambierà, lo scriveremo accanto al link. Mai sponsor o affiliazioni legati al gioco con vincite in denaro."],
+      ["Che dati raccogliete?", `Se navighi soltanto, nessun cookie e nessun dato richiesto. Piano e diario restano nel tuo browser. Tutti i dettagli e le tue scelte sono nella <a href="/it/privacy/">pagina privacy</a>.`],
       ["YUGRIND organizza tornei o accetta scommesse?", "No. Siamo un calendario indipendente: non vendiamo posti nei tornei e non abbiamo rapporti con siti di gioco online."],
     ];
     $app.innerHTML = `<section class="panel hero"><span class="eyebrow">${icon("spade")} Chi siamo</span><h1>Fatto da un giocatore, <em>per i giocatori.</em></h1>
@@ -612,7 +615,7 @@
           <li>${icon("ticket")} Strutture lette dai PDF e «mi conviene entrare?»</li>
           <li>${icon("live")} Avvisi Telegram: «late reg chiude tra 30'»</li>
           <li>${icon("bed")} Guide curate di ogni città del poker</li></ul></div>
-        <div class="box"><h3>${icon("info")} Contatti</h3><p class="meta" style="margin:0"><a href="mailto:info@yugrind.com">info@yugrind.com</a></p></div>
+        <div class="box"><h3>${icon("info")} Contatti</h3><p class="meta" style="margin:0">Giuliano Puggioni, impresa individuale<br>Via Genova 10, 07100 Sassari (SS)<br>P.IVA 02505340907 · REA SS-181151<br><a href="mailto:info@yugrind.com">info@yugrind.com</a><br>PEC <a href="mailto:puggionigiuliano@pec.it">puggionigiuliano@pec.it</a></p></div>
       </aside></div>`;
   }
   function notFound() { $app.innerHTML = `<div class="empty">Pagina non trovata.<br><br><a class="btn" href="#/">Torna al calendario</a></div>`; }

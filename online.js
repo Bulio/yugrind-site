@@ -2,6 +2,7 @@
    Usa la «presenza» di Supabase Realtime (stesso progetto UE dell'area iscritti) con un collegamento diretto e leggero:
    niente libreria, niente cookie, niente nomi. Ogni scheda aperta manda solo un codice casuale, che sparisce quando la chiudi
    o dopo 60 secondi in background. Conta «sito» o «sala» secondo <html data-online="...">.
+   17/12/2026: non parte se il browser manda «Global Privacy Control»/«Do Not Track» o se la persona l'ha spento nella pagina privacy.
    Chi vuole il numero: window.YG_ONLINE.on(c => ...) con c = { tot, sala }. */
 (function () {
   "use strict";
@@ -21,7 +22,7 @@
   function emit() { api.last = counts(); for (var i = 0; i < subs.length; i++) { try { subs[i](api.last); } catch (e) { } } }
   function raw(o) { if (ws && ws.readyState === 1) ws.send(JSON.stringify(o)); }
   function connect() {
-    if (ws || document.hidden) return;
+    if (ws || opposto || document.hidden) return;
     stopped = false;
     var url = C.supabaseUrl.replace(/^http/, "ws") + "/realtime/v1/websocket?apikey=" + encodeURIComponent(C.supabaseAnonKey) + "&vsn=1.0.0";
     try { ws = new WebSocket(url); } catch (e) { ws = null; return; }
@@ -54,7 +55,10 @@
     else { clearTimeout(hideT); connect(); }
   });
   window.addEventListener("pagehide", disconnect);
-  connect();
+  // opposizione (art. 21): segnale del browser o scelta fatta in /it/privacy/#scelte (privacy.js)
+  var opposto = navigator.globalPrivacyControl === true || navigator.doNotTrack === "1";
+  try { opposto = opposto || localStorage.getItem("yg_no_conta") === "1"; } catch (e) { }
+  if (opposto) stopped = true; else connect();
 
   // Nella home e nelle altre pagine dell'app: un piccolo «● N online» accanto al logo. La sala disegna il suo.
   if (where !== "sala") {
