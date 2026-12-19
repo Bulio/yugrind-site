@@ -1,6 +1,6 @@
-// Generato da scripts/build_data.py il 2026-12-19 06:32. Non modificare a mano.
+// Generato da scripts/build_data.py il 2026-12-19 17:33. Non modificare a mano.
 window.PLE_DATA = {
- "generated": "2026-12-19 06:32",
+ "generated": "2026-12-19 17:33",
  "festivals": [
   {
    "tour": "Malta Poker Festival",
@@ -8765,6 +8765,18 @@ window.PLE_DATA = {
   {
    "venue_id": "banco-casino-bratislava-bratislava",
    "date": "2027-01-31",
+   "time": "15:00",
+   "name": "MYSTERY Champions (130€+100€ BOUNTY)",
+   "series": null,
+   "buy_in_eur": 130,
+   "buy_in_text": "100€ + 30€",
+   "guarantee_eur": null,
+   "kind": "tournament",
+   "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=31de7f37-a47c-4479-85ce-1a22232d7260"
+  },
+  {
+   "venue_id": "banco-casino-bratislava-bratislava",
+   "date": "2027-01-31",
    "time": "17:00",
    "name": "SUNDAY Champions",
    "series": null,
@@ -9380,14 +9392,14 @@ window.PLE_DATA = {
    "key": "banco_ba",
    "label": "Banco Casino Bratislava",
    "url": "https://www.bancocasino.sk/ba/sk/turnaje",
-   "fetched_at": "2026-12-19T06:32",
-   "rows": 114
+   "fetched_at": "2026-12-19T17:33",
+   "rows": 115
   },
   {
    "key": "casinos_at",
    "label": "Casinos Austria",
    "url": "https://www.casinos.at/events/poker-kalender",
-   "fetched_at": "2026-12-19T06:32",
+   "fetched_at": "2026-12-19T17:32",
    "rows": 360
   }
  ]
