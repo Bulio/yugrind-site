@@ -1,6 +1,6 @@
-// Generato da scripts/build_data.py il 2026-12-22 06:33. Non modificare a mano.
+// Generato da scripts/build_data.py il 2026-12-22 17:33. Non modificare a mano.
 window.PLE_DATA = {
- "generated": "2026-12-22 06:33",
+ "generated": "2026-12-22 17:33",
  "festivals": [
   {
    "tour": "Malta Poker Festival",
@@ -9269,14 +9269,14 @@ window.PLE_DATA = {
    "key": "banco_ba",
    "label": "Banco Casino Bratislava",
    "url": "https://www.bancocasino.sk/ba/sk/turnaje",
-   "fetched_at": "2026-12-22T06:33",
+   "fetched_at": "2026-12-22T17:33",
    "rows": 106
   },
   {
    "key": "casinos_at",
    "label": "Casinos Austria",
    "url": "https://www.casinos.at/events/poker-kalender",
-   "fetched_at": "2026-12-22T06:32",
+   "fetched_at": "2026-12-22T17:32",
    "rows": 360
   }
  ]
