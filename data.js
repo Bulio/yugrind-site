@@ -1,6 +1,6 @@
-// Generato da scripts/build_data.py il 2026-12-24 17:33. Non modificare a mano.
+// Generato da scripts/build_data.py il 2026-12-25 06:32. Non modificare a mano.
 window.PLE_DATA = {
- "generated": "2026-12-24 17:33",
+ "generated": "2026-12-25 06:32",
  "festivals": [
   {
    "tour": "Malta Poker Festival",
@@ -3671,30 +3671,6 @@ window.PLE_DATA = {
   }
  ],
  "dated": [
-  {
-   "venue_id": "banco-casino-bratislava-bratislava",
-   "date": "2026-12-24",
-   "time": "00:00",
-   "name": "CASINO CLOSED",
-   "series": null,
-   "buy_in_eur": 0,
-   "buy_in_text": null,
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=f4ecd26f-0850-47ab-ac16-a895aff60cc4"
-  },
-  {
-   "venue_id": "casino-linz-linz",
-   "date": "2026-12-24",
-   "time": "19:00",
-   "name": "Bad Beat Jackpot",
-   "series": null,
-   "buy_in_eur": null,
-   "buy_in_text": null,
-   "guarantee_eur": null,
-   "kind": "cash",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-24-bad-beat-jackpot-linz"
-  },
   {
    "venue_id": "banco-casino-bratislava-bratislava",
    "date": "2026-12-25",
@@ -8916,6 +8892,18 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-09-capt-major-satellite-salzburg"
   },
   {
+   "venue_id": "casino-bregenz-bregenz",
+   "date": "2027-02-09",
+   "time": "18:30",
+   "name": "NLH Satellite to Freezeout",
+   "series": null,
+   "buy_in_eur": 120,
+   "buy_in_text": "€ 100 + 20",
+   "guarantee_eur": null,
+   "kind": "tournament",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-09-nlh-satellite-to-freezeout-bregenz"
+  },
+  {
    "venue_id": "casino-linz-linz",
    "date": "2027-02-09",
    "time": "19:00",
@@ -9245,14 +9233,14 @@ window.PLE_DATA = {
    "key": "banco_ba",
    "label": "Banco Casino Bratislava",
    "url": "https://www.bancocasino.sk/ba/sk/turnaje",
-   "fetched_at": "2026-12-24T17:33",
-   "rows": 104
+   "fetched_at": "2026-12-25T06:32",
+   "rows": 103
   },
   {
    "key": "casinos_at",
    "label": "Casinos Austria",
    "url": "https://www.casinos.at/events/poker-kalender",
-   "fetched_at": "2026-12-24T17:32",
+   "fetched_at": "2026-12-25T06:32",
    "rows": 360
   }
  ]
