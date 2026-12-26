@@ -1,6 +1,6 @@
-// Generato da scripts/build_data.py il 2026-12-26 08:38. Non modificare a mano.
+// Generato da scripts/build_data.py il 2026-12-26 17:33. Non modificare a mano.
 window.PLE_DATA = {
- "generated": "2026-12-26 08:38",
+ "generated": "2026-12-26 17:33",
  "festivals": [
   {
    "tour": "Malta Poker Festival",
@@ -8760,6 +8760,30 @@ window.PLE_DATA = {
    "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=f263a526-2d97-43ff-8816-4fa4c85e3250"
   },
   {
+   "venue_id": "casino-salzburg-salzburg",
+   "date": "2027-02-09",
+   "time": "17:30",
+   "name": "NLH | PLO Early Bird Bonus",
+   "series": null,
+   "buy_in_eur": 100,
+   "buy_in_text": "€ 100",
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-09-nlh-plo-early-bird-bonus-salzburg"
+  },
+  {
+   "venue_id": "casino-salzburg-salzburg",
+   "date": "2027-02-09",
+   "time": "17:30",
+   "name": "NLH | PLO Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": 100,
+   "buy_in_text": "€ 100",
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-09-nlh-plo-bad-beat-jackpot-salzburg-1"
+  },
+  {
    "venue_id": "casino-baden-baden-bei-wien",
    "date": "2027-02-09",
    "time": "18:00",
@@ -8842,6 +8866,54 @@ window.PLE_DATA = {
    "guarantee_eur": null,
    "kind": "tournament",
    "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=5664a635-eb37-4b5f-8be0-a77481116a5d"
+  },
+  {
+   "venue_id": "casino-baden-baden-bei-wien",
+   "date": "2027-02-10",
+   "time": "18:00",
+   "name": "Pokermania XXL Main Event Day 1C",
+   "series": "Pokermania",
+   "buy_in_eur": 230,
+   "buy_in_text": "€ 200 + 30",
+   "guarantee_eur": null,
+   "kind": "tournament",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-10-pokermania-xxl-main-event-day-1c-baden"
+  },
+  {
+   "venue_id": "casino-seefeld-seefeld-in-tirol",
+   "date": "2027-02-10",
+   "time": "18:20",
+   "name": "Wednesday Poker Challenge | NLH Deepstack",
+   "series": null,
+   "buy_in_eur": 60,
+   "buy_in_text": "€ 50 + 10",
+   "guarantee_eur": null,
+   "kind": "tournament",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-10-wednesday-poker-challenge-nlh-deepstack-seefeld-1"
+  },
+  {
+   "venue_id": "casino-seefeld-seefeld-in-tirol",
+   "date": "2027-02-10",
+   "time": "18:20",
+   "name": "NLH CAPT Innsbruck Satellite / 2 Tickets GTD € 550",
+   "series": "CAPT",
+   "buy_in_eur": 60,
+   "buy_in_text": "€ 50 + 10",
+   "guarantee_eur": null,
+   "kind": "tournament",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-10-nlh-capt-innsbruck-satellite-2-tickets-gtd-eur-550-seefeld"
+  },
+  {
+   "venue_id": "casino-salzburg-salzburg",
+   "date": "2027-02-10",
+   "time": "19:30",
+   "name": "Poker Mittwoch | NLH",
+   "series": null,
+   "buy_in_eur": 36,
+   "buy_in_text": "€ 30 + 6",
+   "guarantee_eur": null,
+   "kind": "tournament",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-10-poker-mittwoch-nlh-salzburg"
   },
   {
    "venue_id": "banco-casino-bratislava-bratislava",
@@ -9149,14 +9221,14 @@ window.PLE_DATA = {
    "key": "banco_ba",
    "label": "Banco Casino Bratislava",
    "url": "https://www.bancocasino.sk/ba/sk/turnaje",
-   "fetched_at": "2026-12-26T08:38",
+   "fetched_at": "2026-12-26T17:33",
    "rows": 102
   },
   {
    "key": "casinos_at",
    "label": "Casinos Austria",
    "url": "https://www.casinos.at/events/poker-kalender",
-   "fetched_at": "2026-12-25T06:32",
+   "fetched_at": "2026-12-26T17:32",
    "rows": 360
   }
  ]
