@@ -1,6 +1,6 @@
-// Generato da scripts/build_data.py il 2026-12-28 06:33. Non modificare a mano.
+// Generato da scripts/build_data.py il 2026-12-28 07:04. Non modificare a mano.
 window.PLE_DATA = {
- "generated": "2026-12-28 06:33",
+ "generated": "2026-12-28 07:04",
  "festivals": [
   {
    "tour": "Malta Poker Festival",
@@ -1990,6 +1990,41 @@ window.PLE_DATA = {
    "id": "czech-poker-masters-2026-12-24"
   },
   {
+   "festival": "EPM €3M Rozvadov",
+   "tour": null,
+   "venue": "King’s Resort Rozvadov",
+   "city": "Rozvadov",
+   "country": "CZ",
+   "lat": null,
+   "lon": null,
+   "timezone": "Europe/Prague",
+   "start_date": "2027-01-01",
+   "end_date": "2027-01-13",
+   "website": "https://www.eurorounders.com/epm-rozvadov-jan2027",
+   "source_urls": [
+    "https://www.eurorounders.com/epm-rozvadov-jan2027",
+    "https://www.eurorounders.com/ips-2m-rozvadov-feb-2027",
+    "https://www.eurorounders.com/kingsmillion2027"
+   ],
+   "confidence": "medium",
+   "notes": "Estratto in automatico (modello gratis) da www.eurorounders.com il 2026-12-28; date e cifre verificate sul testo della pagina. | Estratto in automatico (modello gratis) da www.eurorounders.com il 2026-12-28; date e cifre verificate sul testo della pagina. | Estratto in automatico (modello gratis) da www.eurorounders.com il 2026-12-28; date e cifre verificate sul testo della pagina.",
+   "events": [
+    {
+     "name": "Euro Poker Million",
+     "is_main": true,
+     "buy_in_eur": null,
+     "guarantee_eur": 3000000,
+     "flights": [],
+     "level_minutes": null,
+     "starting_stack": null,
+     "late_reg": null,
+     "structure_url": null,
+     "id": "euro-poker-million"
+    }
+   ],
+   "id": "epm-3m-rozvadov-2027-01-01"
+  },
+  {
    "festival": "PokerStars Open Campione 2027",
    "tour": "PokerStars Open",
    "venue": "Casinò di Campione d'Italia",
@@ -2109,22 +2144,37 @@ window.PLE_DATA = {
    "id": "battle-of-malta-barcelona-2027-01-20"
   },
   {
-   "festival": "EPT Paris 2027",
-   "tour": "PokerStars EPT",
+   "festival": "EPT Paris",
+   "tour": null,
+   "venue": "Le Palais des Congrès",
    "city": "Paris",
    "country": "FR",
+   "lat": null,
+   "lon": null,
    "timezone": "Europe/Paris",
-   "venue": null,
    "start_date": "2027-02-09",
    "end_date": "2027-02-20",
    "website": "https://www.pokerstarslive.com/ept/paris/",
    "source_urls": [
     "https://www.pokerstarslive.com/ept/paris/"
    ],
-   "confidence": "high",
-   "events": [],
-   "notes": "Date dal calendario ufficiale PokerStars Live (lettura automatica). Sede, eventi e buy-in: vedi le altre fonti o il sito ufficiale.",
-   "id": "ept-paris-2027-2027-02-09"
+   "confidence": "medium",
+   "notes": "Estratto in automatico (modello gratis) da www.pokerstarslive.com il 2026-12-28; date e cifre verificate sul testo della pagina. | Date dal calendario ufficiale PokerStars Live (lettura automatica). Sede, eventi e buy-in: vedi le altre fonti o il sito ufficiale.",
+   "events": [
+    {
+     "name": "EPT Main Event",
+     "is_main": true,
+     "buy_in_eur": 5000,
+     "guarantee_eur": null,
+     "flights": [],
+     "level_minutes": null,
+     "starting_stack": null,
+     "late_reg": null,
+     "structure_url": null,
+     "id": "ept-main-event"
+    }
+   ],
+   "id": "ept-paris-2027-02-09"
   },
   {
    "festival": "Tana delle Tigri",
@@ -2197,7 +2247,7 @@ window.PLE_DATA = {
     "https://www.pokerstarslive.com/irishopen/"
    ],
    "confidence": "high",
-   "notes": "48 eventi. Main Event 1.150 / 2,5M GTD (RedStar indica 1.050 e date 18-27 mar: discrepanza). Mystery Bounty 1.150 / 1M GTD (da 18 mar 12:00); Mini Irish Open 250 / 1M GTD (da 18 mar 18:00). Day 2 il 27/3 13:00, Day 3 il 28/3, finale 29/3. | Date dal calendario ufficiale PokerStars Live (lettura automatica). Sede, eventi e buy-in: vedi le altre fonti o il sito ufficiale.",
+   "notes": "48 eventi. Main Event 1.150 / 2,5M GTD (RedStar indica 1.050 e date 18-27 mar: discrepanza). Mystery Bounty 1.150 / 1M GTD (da 18 mar 12:00); Mini Irish Open 250 / 1M GTD (da 18 mar 18:00). Day 2 il 27/3 13:00, Day 3 il 28/3, finale 29/3. | Estratto in automatico (modello gratis) da www.pokerstarslive.com il 2026-12-28; date e cifre verificate sul testo della pagina. | Date dal calendario ufficiale PokerStars Live (lettura automatica). Sede, eventi e buy-in: vedi le altre fonti o il sito ufficiale.",
    "events": [
     {
      "name": "Irish Open Main Event",
@@ -9197,14 +9247,14 @@ window.PLE_DATA = {
    "key": "banco_ba",
    "label": "Banco Casino Bratislava",
    "url": "https://www.bancocasino.sk/ba/sk/turnaje",
-   "fetched_at": "2026-12-28T06:33",
+   "fetched_at": "2026-12-28T07:04",
    "rows": 100
   },
   {
    "key": "casinos_at",
    "label": "Casinos Austria",
    "url": "https://www.casinos.at/events/poker-kalender",
-   "fetched_at": "2026-12-28T06:32",
+   "fetched_at": "2026-12-28T07:03",
    "rows": 360
   }
  ]
