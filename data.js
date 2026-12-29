@@ -1,6 +1,6 @@
-// Generato da scripts/build_data.py il 2026-12-29 06:32. Non modificare a mano.
+// Generato da scripts/build_data.py il 2026-12-29 17:33. Non modificare a mano.
 window.PLE_DATA = {
- "generated": "2026-12-29 06:32",
+ "generated": "2026-12-29 17:33",
  "festivals": [
   {
    "tour": "Malta Poker Festival",
@@ -8726,6 +8726,18 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-11-pokermania-xxl-main-event-day-1c-baden"
   },
   {
+   "venue_id": "casino-graz-graz",
+   "date": "2027-02-11",
+   "time": "18:00",
+   "name": "Cash Game Days",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-11-cash-game-days-graz"
+  },
+  {
    "venue_id": "casino-innsbruck-innsbruck",
    "date": "2027-02-11",
    "time": "18:20",
@@ -8846,6 +8858,18 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-12-nlh-plo-bad-beat-jackpot-salzburg-1"
   },
   {
+   "venue_id": "casino-graz-graz",
+   "date": "2027-02-12",
+   "time": "18:00",
+   "name": "Cash Game Days",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-12-cash-game-days-graz-1"
+  },
+  {
    "venue_id": "casino-innsbruck-innsbruck",
    "date": "2027-02-12",
    "time": "18:20",
@@ -8930,18 +8954,6 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-13-nlh-xl-freezeout-1b-bregenz"
   },
   {
-   "venue_id": "casino-linz-linz",
-   "date": "2027-02-13",
-   "time": "17:00",
-   "name": "Saturday Deepstack Freezeout",
-   "series": null,
-   "buy_in_eur": 120,
-   "buy_in_text": "€ 100 + 20",
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-13-saturday-deepstack-freezeout-linz"
-  },
-  {
    "venue_id": "casino-seefeld-seefeld-in-tirol",
    "date": "2027-02-13",
    "time": "17:20",
@@ -8952,18 +8964,6 @@ window.PLE_DATA = {
    "guarantee_eur": null,
    "kind": "tournament",
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-13-saturday-poker-challenge-nlh-deepstack-xl-seefeld"
-  },
-  {
-   "venue_id": "casino-salzburg-salzburg",
-   "date": "2027-02-13",
-   "time": "17:30",
-   "name": "NLH | PLO Early Bird Bonus",
-   "series": null,
-   "buy_in_eur": 100,
-   "buy_in_text": "€ 100",
-   "guarantee_eur": null,
-   "kind": "cash",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-13-nlh-plo-early-bird-bonus-salzburg"
   },
   {
    "venue_id": "casino-seefeld-seefeld-in-tirol",
@@ -9247,14 +9247,14 @@ window.PLE_DATA = {
    "key": "banco_ba",
    "label": "Banco Casino Bratislava",
    "url": "https://www.bancocasino.sk/ba/sk/turnaje",
-   "fetched_at": "2026-12-29T06:32",
+   "fetched_at": "2026-12-29T17:33",
    "rows": 100
   },
   {
    "key": "casinos_at",
    "label": "Casinos Austria",
    "url": "https://www.casinos.at/events/poker-kalender",
-   "fetched_at": "2026-12-29T06:32",
+   "fetched_at": "2026-12-29T17:32",
    "rows": 360
   }
  ]
