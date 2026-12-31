@@ -1,6 +1,6 @@
-// Generato da scripts/build_data.py il 2026-12-31 06:32. Non modificare a mano.
+// Generato da scripts/build_data.py il 2026-12-31 17:32. Non modificare a mano.
 window.PLE_DATA = {
- "generated": "2026-12-31 06:32",
+ "generated": "2026-12-31 17:32",
  "festivals": [
   {
    "tour": "Malta Poker Festival",
@@ -3935,18 +3935,6 @@ window.PLE_DATA = {
    "guarantee_eur": null,
    "kind": "cash",
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-01-02-x-mas-cash-game-aktion-innsbruck"
-  },
-  {
-   "venue_id": "banco-casino-bratislava-bratislava",
-   "date": "2027-01-02",
-   "time": "19:00",
-   "name": "Super Saturday",
-   "series": null,
-   "buy_in_eur": 50,
-   "buy_in_text": null,
-   "guarantee_eur": 10000,
-   "kind": "tournament",
-   "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=a8f9dc9b-a57f-4d1a-9cb3-e72d1dda29ce"
   },
   {
    "venue_id": "casino-salzburg-salzburg",
@@ -9222,14 +9210,14 @@ window.PLE_DATA = {
    "key": "banco_ba",
    "label": "Banco Casino Bratislava",
    "url": "https://www.bancocasino.sk/ba/sk/turnaje",
-   "fetched_at": "2026-12-31T06:32",
-   "rows": 98
+   "fetched_at": "2026-12-31T17:32",
+   "rows": 97
   },
   {
    "key": "casinos_at",
    "label": "Casinos Austria",
    "url": "https://www.casinos.at/events/poker-kalender",
-   "fetched_at": "2026-12-31T06:32",
+   "fetched_at": "2026-12-31T17:32",
    "rows": 360
   }
  ]
