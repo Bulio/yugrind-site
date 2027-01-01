@@ -1,6 +1,6 @@
-// Generato da scripts/build_data.py il 2026-12-31 17:32. Non modificare a mano.
+// Generato da scripts/build_data.py il 2027-01-01 06:32. Non modificare a mano.
 window.PLE_DATA = {
- "generated": "2026-12-31 17:32",
+ "generated": "2027-01-01 06:32",
  "festivals": [
   {
    "tour": "Malta Poker Festival",
@@ -3720,54 +3720,6 @@ window.PLE_DATA = {
   }
  ],
  "dated": [
-  {
-   "venue_id": "banco-casino-bratislava-bratislava",
-   "date": "2026-12-31",
-   "time": "00:00",
-   "name": "CASINO CLOSED",
-   "series": null,
-   "buy_in_eur": 0,
-   "buy_in_text": null,
-   "guarantee_eur": null,
-   "kind": "tournament",
-   "url": "https://www.bancocasino.sk/ba/sk/tournaments/detail?id=74356988-8e92-4d64-9eb4-4c236fe3d50c"
-  },
-  {
-   "venue_id": "casino-salzburg-salzburg",
-   "date": "2026-12-31",
-   "time": "17:30",
-   "name": "NLH | PLO Early Bird Bonus",
-   "series": null,
-   "buy_in_eur": 100,
-   "buy_in_text": "€ 100",
-   "guarantee_eur": null,
-   "kind": "cash",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-31-nlh-plo-early-bird-bonus-salzburg"
-  },
-  {
-   "venue_id": "casino-salzburg-salzburg",
-   "date": "2026-12-31",
-   "time": "17:30",
-   "name": "NLH | PLO Bad Beat Jackpot",
-   "series": null,
-   "buy_in_eur": 100,
-   "buy_in_text": "€ 100",
-   "guarantee_eur": null,
-   "kind": "cash",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-31-nlh-plo-bad-beat-jackpot-salzburg"
-  },
-  {
-   "venue_id": "casino-linz-linz",
-   "date": "2026-12-31",
-   "time": "19:00",
-   "name": "Bad Beat Jackpot",
-   "series": null,
-   "buy_in_eur": null,
-   "buy_in_text": null,
-   "guarantee_eur": null,
-   "kind": "cash",
-   "url": "https://www.casinos.at/events/poker-kalender/detail/2026-12-31-bad-beat-jackpot-linz"
-  },
   {
    "venue_id": "banco-casino-bratislava-bratislava",
    "date": "2027-01-01",
@@ -8929,6 +8881,18 @@ window.PLE_DATA = {
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-14-bad-beat-jackpot-linz"
   },
   {
+   "venue_id": "casino-salzburg-salzburg",
+   "date": "2027-02-15",
+   "time": "17:30",
+   "name": "NLH | PLO Early Bird Bonus",
+   "series": null,
+   "buy_in_eur": 100,
+   "buy_in_text": "€ 100",
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-15-nlh-plo-early-bird-bonus-salzburg"
+  },
+  {
    "venue_id": "banco-casino-bratislava-bratislava",
    "date": "2027-02-15",
    "time": "18:00",
@@ -8975,6 +8939,30 @@ window.PLE_DATA = {
    "guarantee_eur": null,
    "kind": "tournament",
    "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-15-nlh-capt-innsbruck-satellite-2-tickets-gtd-eur-1100-or-2x-eur-550-innsbruck"
+  },
+  {
+   "venue_id": "casino-linz-linz",
+   "date": "2027-02-15",
+   "time": "19:00",
+   "name": "Bad Beat Jackpot",
+   "series": null,
+   "buy_in_eur": null,
+   "buy_in_text": null,
+   "guarantee_eur": null,
+   "kind": "cash",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-15-bad-beat-jackpot-linz"
+  },
+  {
+   "venue_id": "casino-linz-linz",
+   "date": "2027-02-15",
+   "time": "19:00",
+   "name": "Low Budget Monday",
+   "series": null,
+   "buy_in_eur": 30,
+   "buy_in_text": "€ 25 + 5",
+   "guarantee_eur": null,
+   "kind": "tournament",
+   "url": "https://www.casinos.at/events/poker-kalender/detail/2027-02-15-low-budget-monday-linz"
   },
   {
    "venue_id": "banco-casino-bratislava-bratislava",
@@ -9210,14 +9198,14 @@ window.PLE_DATA = {
    "key": "banco_ba",
    "label": "Banco Casino Bratislava",
    "url": "https://www.bancocasino.sk/ba/sk/turnaje",
-   "fetched_at": "2026-12-31T17:32",
-   "rows": 97
+   "fetched_at": "2027-01-01T06:32",
+   "rows": 96
   },
   {
    "key": "casinos_at",
    "label": "Casinos Austria",
    "url": "https://www.casinos.at/events/poker-kalender",
-   "fetched_at": "2026-12-31T17:32",
+   "fetched_at": "2027-01-01T06:32",
    "rows": 360
   }
  ]
